@@ -23,10 +23,6 @@ globalThis.AppState = {
 
     }
 
-    search_field = document.getElementById('search');
-    search_field.addEventListener("input", async (_) => {
-        filterText(search_field.value, text_area, AppState.original_text)
-    })
 
     xml_selector_form = document.getElementById('xmlSelectorForm');
     xml_selector_form.addEventListener('submit', async (e) => {
