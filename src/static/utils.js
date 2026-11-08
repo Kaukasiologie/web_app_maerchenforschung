@@ -65,9 +65,12 @@ async function handle_button_press(btn, body, handler) {
         console.log("awaiting")
         await handler(body);
     } catch (err) {
-
         const msg = 'Error: ' + err.message
         const error_element = document.getElementById("text-area-error")
+        if (error_element == null){
+            alert(msg)
+            return
+        }
         error_element.classList.remove('invisible')
         error_element.textContent = msg
 
