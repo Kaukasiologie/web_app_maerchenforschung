@@ -2,7 +2,6 @@ REQUEST_IN_FLIGHT = false;
 
 globalThis.AppState = {
     form_data: null,
-    original_text: '',
     coeff_cutoff: 0,
     pos_coefs: null,
     pos_features: null
@@ -18,15 +17,9 @@ globalThis.AppState = {
 
         server_response = res.res;
 
-        AppState.original_text = server_response;
         text_area.innerHTML = server_response
 
     }
-
-    search_field = document.getElementById('search');
-    search_field.addEventListener("input", async (_) => {
-        filterText(search_field.value, text_area, AppState.original_text)
-    })
 
     xml_selector_form = document.getElementById('xmlSelectorForm');
     xml_selector_form.addEventListener('submit', async (e) => {
