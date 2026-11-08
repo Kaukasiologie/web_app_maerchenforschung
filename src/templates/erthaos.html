@@ -19,7 +19,7 @@
                <h3>
   Anpassen
 <span style="cursor: help; font-weight: bold; border: 1px solid #007BFF; border-radius: 50%; padding: 0 5px;" title="Informationen zur Zusammensetzung des Labels finden Sie auf der Seite &quot;Markup&quot; und den darunter angeordneten Abschnitte: Attribut a-d.">i</span>
- </h3> 
+ </h3>
                <form id="xmlSelectorForm" action="/labler_get_gesep_list" method="post">
                     {{ forms1 }}
                     <br />
@@ -35,7 +35,7 @@
 
             <div class="text-container">
                 <div>
-                    <input type="text" id="search" placeholder="🔍︎" oninput="filterText()" on>
+                    <input type="text" id="search" placeholder="🔍︎" oninput="filterTextErthaos()" on>
                 </div>
                 <div class="text-area" id="episodeLabelsText">
                 </div>
@@ -50,7 +50,7 @@
         <label for="card-toggle-2" id='card-toggle-label-2' class="card-toggle-label"> </label>
         <div id="card-2" class="card">
             <aside class="sidepanel">
-  
+
                 <h3>
   Training und Motiverkennung
 <span style="cursor: help; font-weight: bold; border: 1px solid #007BFF; border-radius: 50%; padding: 0 5px;" title="Sie k&ouml;nnen die Anzahl der Merkmale korrigieren, indem Sie auf die gew&uuml;nschte Stelle der Grafik klicken - erst nachdem beim &Uuml;berfahren mit der Maus ein Koeffizient angezeigt wird.">i</span>
@@ -93,5 +93,6 @@
 </body>
 
 <script type="text/javascript" src="static/form_erthaos.js"></script>
+<script type="text/javascript" src="static/utils.js"></script>
 
 </html>

@@ -9,44 +9,16 @@ globalThis.AppState = {
     pos_features: null
 }
 
-function filterText() {
+function filterTextErthaos() {
 
-    const input = document.getElementById('search').value.toLowerCase();
+    const input = document.getElementById('search').value
 
     original_text = AppState.original_text
-
-    if (!input) { return }
-
     const textArea = document.getElementById('episodeLabelsText');
 
-    new_text = ''
-    original_text.split('\n').forEach(line => {
-        if (line.toLowerCase().includes(input) && input) {
-            new_text += line + '\n'
-        }
-    })
-    regexp = new RegExp(input, 'gi')
-    textArea.innerHTML = new_text.replace(regexp, "<mark>$&</mark>")
+    // this function only works if utils.js is used as a script on the same page
+    filterText(input, textArea, original_text)
 
-}
-
-async function server_request(target, bodyJson) {
-    const res = await fetch(target, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(bodyJson)
-    });
-
-    if (!res.ok) {
-        throw new Error('Generic Error. Network response not OK: ' + res.status);
-    }
-
-    let resp = await res.json()
-    if (resp.err != null) {
-        const server_error = resp.err;
-        throw new Error('Server Error: ' + server_error);
-    }
-    return resp
 }
 
 // Add mouse move event listener
@@ -167,26 +139,6 @@ async function server_request(target, bodyJson) {
         textArea.innerHTML = server_response
 
     }
-
-    async function handle_button_press(btn, body, handler) {
-
-        original_buton_text = btn.textContent;
-
-        try {
-            REQUEST_IN_FLIGHT = true;
-            btn.disabled = true;
-            btn.textContent = "waiting...";
-            console.log("awaiting")
-            await handler(body);
-        } catch (err) {
-            alert('Error: ' + err.message);
-        } finally {
-            REQUEST_IN_FLIGHT = false;
-            btn.disabled = false;
-            btn.textContent = original_buton_text;
-        }
-    }
-
 
     xml_selector_form = document.getElementById('xmlSelectorForm');
     xml_selector_form.addEventListener('submit', async (e) => {
