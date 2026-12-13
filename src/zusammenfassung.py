@@ -128,11 +128,13 @@ def zusammenfassung_notebook(Repertoire=None, Gesuchter_Typ=None):
     anzahl_ohne_treffern = 0
 
     # --- Kopf ---
+    output = []
+    output.append(None)
+
     if Gesuchter_Typ is None:
         output.append("Auswertung aller gelabelten Zeilen\n")
     else:
         output.append(f"Der gesuchte Typ = {Gesuchter_Typ}\n")
-
     output.append("=============================\n")
 
     # --- Pro Text ---
@@ -169,13 +171,18 @@ def zusammenfassung_notebook(Repertoire=None, Gesuchter_Typ=None):
 
     print("from inside zusammenfassung_notebook ..............................")
 
+    
+# --- Zusammenfassung ---
+    output[0] = zeige_zusammenfassung(
+        anzahl_mit_treffern,
+        anzahl_ohne_treffern
+    )
+
     return (
         ''.join(output),
         anzahl_mit_treffern,
         anzahl_ohne_treffern
     )
-
-
 # ------------------------------
 # Benutzerabfrage
 # ------------------------------
@@ -195,8 +202,11 @@ def frage_typ_ab():
 # ------------------------------
 
 def zeige_zusammenfassung(mit_treffern, ohne_treffern):
-    print("\n=============================")
-    print("Zusammenfassung:")
-    print(f"Gelabelte Texte: {mit_treffern}")
-    print(f"Nicht gelabelte Texte: {ohne_treffern}")
-    print(f"Gesamtzahl Texte: {mit_treffern + ohne_treffern}")
+    return (
+        "\n=============================\n"
+        "Zusammenfassung:\n"
+        f"Gelabelte Texte: {mit_treffern}\n"
+        f"Nicht gelabelte Texte: {ohne_treffern}\n"
+        f"Gesamtzahl Texte: {mit_treffern + ohne_treffern}\n"
+    )
+        
