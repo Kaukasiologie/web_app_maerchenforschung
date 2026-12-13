@@ -24,7 +24,7 @@
    </xs:enumeration>
    <xs:enumeration value="AMULETT_erhalten">
     <xs:annotation>
-     <xs:documentation source="3">0:H</xs:documentation>
+     <xs:documentation source="3">2:H</xs:documentation>
      <xs:documentation source="2">Handlungskonsequenz mit gutem Ausgang</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -78,7 +78,7 @@
    </xs:enumeration>
    <xs:enumeration value="ANEIGNUNG_Beheben_angehen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -126,18 +126,19 @@
    </xs:enumeration>
    <xs:enumeration value="Auferstehung_vortäuschen">
     <xs:annotation>
-     <xs:documentation source="1">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Auffälligen_GEGENSTAND_abtretten">
     <xs:annotation>
-     <xs:documentation source="1">2:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:f:H:h</xs:documentation>
      <xs:documentation source="2">f=Handlungsbedarf oder/und Auftrag zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden. H=Abtretten ablehnen.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Auffälligen_GEGENSTAND_erlangen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -149,8 +150,14 @@
    </xs:enumeration>
    <xs:enumeration value="AUFKLÄRUNG_des_Geheimnisses_angehen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="Aufrichtigkeit_beweisen">
+    <xs:annotation>
+     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
+     <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Auftrag_zum_Kochen">
@@ -199,6 +206,12 @@
     <xs:annotation>
      <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="Auswahlmöglichkeit_erhalten">
+    <xs:annotation>
+     <xs:documentation source="1">0:HhFf:H:h</xs:documentation>
+     <xs:documentation source="2">HhFf=Handlungsanweisung mit Alternativen; H/h=Handlung mit guter/böser Absicht.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Baum_fällen">
@@ -298,6 +311,12 @@
      <xs:documentation source="2">F/f=Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
+   <xs:enumeration value="Bestrafung">
+    <xs:annotation>
+     <xs:documentation source="1">0:H:h</xs:documentation>
+     <xs:documentation source="2">H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
    <xs:enumeration value="BETÄUBUNG">
     <xs:annotation>
      <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
@@ -314,12 +333,6 @@
     <xs:annotation>
      <xs:documentation source="1">1:F:f:H:h</xs:documentation>
      <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Bitte_einreichen">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
-     <xs:documentation source="2">F/f=Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Blamage_erzielen">
@@ -348,7 +361,7 @@
    </xs:enumeration>
    <xs:enumeration value="BOTSCHAFTEN_versenden">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung mit guter/böser Absicht.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -366,7 +379,7 @@
    </xs:enumeration>
    <xs:enumeration value="Diebstahl_eingestehen">
     <xs:annotation>
-     <xs:documentation source="1">2:H:h</xs:documentation>
+     <xs:documentation source="1">0:H:h</xs:documentation>
      <xs:documentation source="2">H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -374,12 +387,6 @@
     <xs:annotation>
      <xs:documentation source="1">1:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Edelmut_zeigen">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
-     <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="EIFERSUCHT">
@@ -432,7 +439,7 @@
    </xs:enumeration>
    <xs:enumeration value="ENTHÜLLUNG_der_Wahrheit">
     <xs:annotation>
-     <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
@@ -469,17 +476,17 @@
    </xs:enumeration>
    <xs:enumeration value="ERBSCHAFT_hinterlassen">
     <xs:annotation>
-     <xs:documentation source="1">1:H:h</xs:documentation>
+     <xs:documentation source="1">2:H:h</xs:documentation>
      <xs:documentation source="2">H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="ERBSCHAFT_teilen">
     <xs:annotation>
-     <xs:documentation source="1">1:F:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Erkundungsaktion">
+   <xs:enumeration value="Erkundigung">
     <xs:annotation>
      <xs:documentation source="1">1:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
@@ -499,17 +506,11 @@
    </xs:enumeration>
    <xs:enumeration value="ERNTE_Verarbeiten_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Erstaunen">
-    <xs:annotation>
-     <xs:documentation source="1">2:F:f</xs:documentation>
-     <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Erzählen">
+<xs:enumeration value="Erzählen">
     <xs:annotation>
      <xs:documentation source="1">1:F:H</xs:documentation>
      <xs:documentation source="2">F=Anfang der eingebetteten unbekannten Geschichte; H=Ende der eingebetteten unbekannten Geschichte. Sie unterscheidet sich vom Motiv „Nacherzählen“, bei dem eine bereits bekannte Geschichte erneut erzählt wird.</xs:documentation>
@@ -529,14 +530,14 @@
    </xs:enumeration>
    <xs:enumeration value="EXTERNE_SEELE_vernichten">
     <xs:annotation>
-     <xs:documentation source="1">2:H</xs:documentation>
+     <xs:documentation source="1">3:HF:H:Hh</xs:documentation>
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="FALLE_beheben">
     <xs:annotation>
      <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
-     <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+     <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden (Hh=schrittweise).</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="FALLE_stellen">
@@ -553,7 +554,7 @@
    </xs:enumeration>
    <xs:enumeration value="Fehlende_Fertigkeit_sonstiges_zu_tun_vortäuschen">
     <xs:annotation>
-     <xs:documentation source="1">1F:f:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -661,7 +662,7 @@
    </xs:enumeration>
    <xs:enumeration value="FLUCH">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=beibringen wie man verflucht; F/f=verfluchen; H/h=Wirkung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -805,13 +806,13 @@
    </xs:enumeration>
    <xs:enumeration value="Geänderte_EXISTENZFORM_vortäuschen">
     <xs:annotation>
-     <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Geänderte_IDENTITÄT_vortäuschen">
     <xs:annotation>
-     <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -901,7 +902,7 @@
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_durch_Fluch">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -913,7 +914,7 @@
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_durch_Inkompetenz">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -931,7 +932,7 @@
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_durch_sofortiges_Handeln">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -961,13 +962,13 @@
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_sinnloser_Streitigkeit">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_ungewollter_Eheschließung">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -984,44 +985,38 @@
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_Verrat_durch_die_Eltern">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_Verrat_durch_die_Frau">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_Verrat_durch_die_Geschwister">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_Verrat_durch_die_Weggefährten">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="GEFAHR_von_Verrat_durch_einen_König">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:F:f:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Warnung; F/f:sich auf die Gefahr stoßen; H=vermeiden; h=nicht vermeiden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="GEFAHR_vortäuschen">
+   <xs:enumeration value="Gefahr_vortäuschen">
     <xs:annotation>
      <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Gegen_ein_Tier_kämpfen">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:HF:H:h</xs:documentation>
-     <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="GEHEIME_LIEBESBEZIEHUNG">
@@ -1060,9 +1055,15 @@
      <xs:documentation source="2">F/f=Jemanden beaauftragen zu belauschen: H=zu gunsten; h=zu lasten</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
+   <xs:enumeration value="Gier_und_Neid_auslösen">
+    <xs:annotation>
+     <xs:documentation source="1">0:H:h</xs:documentation>
+     <xs:documentation source="2">H/h=Auslösen</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
    <xs:enumeration value="Gold_oder_GELDPRODUZIERENDES_Zaubermittel_einsetzen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -1148,12 +1149,6 @@
     <xs:annotation>
      <xs:documentation source="1">2:F</xs:documentation>
      <xs:documentation source="2">Wunsch äußern, ohne konkrete Person zu nennen, vgl. Umgang_mit_Werben_um...</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Heiratszusage_erpressen">
-    <xs:annotation>
-     <xs:documentation source="1">1:HF:H:h</xs:documentation>
-     <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Held_erkennen">
@@ -1242,19 +1237,19 @@
    </xs:enumeration>
    <xs:enumeration value="HOLEN_Gegenstand_besorgen">
     <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="HOLEN_Gegenstand_einsetzen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="HOLEN_Gegenstand_erhalten">
     <xs:annotation>
-     <xs:documentation source="1">1:H</xs:documentation>
+     <xs:documentation source="2">1:H</xs:documentation>
      <xs:documentation source="2">H=Bonus</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -1300,10 +1295,10 @@
      <xs:documentation source="2">Je nachdem wer geht, Böse(H) oder Gute (h); wenn keiner geht, dann heißt es *_beheben</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Information_aus_zweiter_Hand">
+<xs:enumeration value="Informationsvermittlung">
     <xs:annotation>
-     <xs:documentation source="1">0:H:h</xs:documentation>
-     <xs:documentation source="2">H=zu gunsten; h=zu lasten</xs:documentation>
+     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
+     <xs:documentation source="2">F=Auftrag zur Vermittlung; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Interesse_vortäuschen">
@@ -1398,8 +1393,8 @@
    </xs:enumeration>
    <xs:enumeration value="KRANKHEIT">
     <xs:annotation>
-     <xs:documentation source="1">2:h:H</xs:documentation>
-     <xs:documentation source="2">H=betroffen sind die Bösen, wird gewöhnlich vom Guten mit Hilfe von Numinosen hervorgerufen</xs:documentation>
+     <xs:documentation source="1">2:H:h</xs:documentation>
+     <xs:documentation source="2">H=betroffen sind die Bösen, wird gewöhnlich vom Guten mit Hilfe von Numinosen hervorgerufen.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="KRANKHEIT_beheben">
@@ -1530,7 +1525,7 @@
    </xs:enumeration>
    <xs:enumeration value="MARKIERUNGEN_vorlegen">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Forderung vorzulegen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -1576,27 +1571,9 @@
      <xs:documentation source="2">H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Menschenhandel">
-    <xs:annotation>
-     <xs:documentation source="1">0:h</xs:documentation>
-     <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
    <xs:enumeration value="Menschliche_Körperteile_in_Edelmetall_verwandeln">
     <xs:annotation>
      <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
-     <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Menschliche_OPFERGABE_beheben">
-    <xs:annotation>
-     <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
-     <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Menschliches_Blut_als_Heilmittel_erforderlich">
-    <xs:annotation>
-     <xs:documentation source="1">0:F:f</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -1614,7 +1591,7 @@
    </xs:enumeration>
    <xs:enumeration value="Missachtung_der_LIEBE">
     <xs:annotation>
-     <xs:documentation source="1">0:h</xs:documentation>
+     <xs:documentation source="1">2:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -1628,6 +1605,12 @@
     <xs:annotation>
      <xs:documentation source="1">0:h</xs:documentation>
      <xs:documentation source="2"/>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="Moderieren">
+    <xs:annotation>
+     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
+     <xs:documentation source="2">F=Auftrag zum Moderieren; H/h=Handlung mit (H) oder ohne (h) Erfolg</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="MUSIKINSTRUMENT_besorgen">
@@ -1678,6 +1661,12 @@
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
+<xs:enumeration value="Neugier_auslösen">
+    <xs:annotation>
+     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="2">H/h=Auslösen gefolgt mit der Reaktion darauf, z.B. "Sich_erkundigen"</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
    <xs:enumeration value="Numinose_Einmischung">
     <xs:annotation>
      <xs:documentation source="1">0:H:h</xs:documentation>
@@ -1702,6 +1691,12 @@
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
+   <xs:enumeration value="OPFERGABE_beheben">
+    <xs:annotation>
+     <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
    <xs:enumeration value="OPFERGABE_verlangen">
     <xs:annotation>
      <xs:documentation source="1">2:h</xs:documentation>
@@ -1720,9 +1715,9 @@
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Personen_mit_der_BEHINDERUNG_gehen_einen_Bund_ein">
+   <xs:enumeration value="Personen_mit_der_Behinderung_gehen_einen_Bund_ein">
     <xs:annotation>
-     <xs:documentation source="1">2:H</xs:documentation>
+     <xs:documentation source="1">0:H</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -1768,16 +1763,40 @@
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Prächtige_Kleidung_erhalten">
+   <xs:enumeration value="PRÄCHTIGE_KLEIDUNG_besorgen">
     <xs:annotation>
-     <xs:documentation source="1">0:H</xs:documentation>
-     <xs:documentation source="2">H=Bonus</xs:documentation>
+     <xs:documentation source="1">3:F:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Prächtigen_Palast_erhalten">
+   <xs:enumeration value="PRÄCHTIGE_KLEIDUNG_erhalten">
     <xs:annotation>
-     <xs:documentation source="1">0:H</xs:documentation>
-     <xs:documentation source="2">H=Bonus</xs:documentation>
+     <xs:documentation source="1">2:H</xs:documentation>
+     <xs:documentation source="2">H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="PRÄCHTIGE_KLEIDUNG_erlangen">
+    <xs:annotation>
+     <xs:documentation source="1">3:F:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="PRÄCHTIGEN_PALAST_besorgen">
+    <xs:annotation>
+     <xs:documentation source="1">2:H</xs:documentation>
+     <xs:documentation source="2">H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="PRÄCHTIGEN_PALAST_erhalten">
+    <xs:annotation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="PRÄCHTIGEN_PALAST_erlangen">
+    <xs:annotation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Priorisierung_vortäuschen">
@@ -1788,7 +1807,7 @@
    </xs:enumeration>
    <xs:enumeration value="PROVIANTPRODUZIERENDES_Zaubermittel_einsetzen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -1807,12 +1826,6 @@
    <xs:enumeration value="Rache_nehmen">
     <xs:annotation>
      <xs:documentation source="1">1:HF:H:h</xs:documentation>
-     <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Rat_mit_Alternativen">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -1956,12 +1969,6 @@
      <xs:documentation source="2">F/f=Rätsel; HF=Tipp; H/h=Reaktion</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Redlichkeit_beweisen">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
-     <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
    <xs:enumeration value="Reiche_Erbschaft_vortäuschen">
     <xs:annotation>
      <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
@@ -1974,7 +1981,7 @@
      <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Reitkünste_zeigen">
+   <xs:enumeration value="Reitkünste_beweisen">
     <xs:annotation>
      <xs:documentation source="1">1:F:f:HF:H:h</xs:documentation>
      <xs:documentation source="2"/>
@@ -2096,7 +2103,7 @@
    </xs:enumeration>
    <xs:enumeration value="SCHÖNE_abtretten">
     <xs:annotation>
-     <xs:documentation source="1">2:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:f:H:h</xs:documentation>
      <xs:documentation source="2">f=Handlungsbedarf oder/und Auftrag zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden. H=Abtretten ablehnen.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2130,7 +2137,7 @@
      <xs:documentation source="2">F/f=Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="SELTENEN_Gegenstand_besorgen">
+<xs:enumeration value="SELTENEN_Gegenstand_besorgen">
     <xs:annotation>
      <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">gefolgt durch *_erlangen</xs:documentation>
@@ -2144,13 +2151,13 @@
    </xs:enumeration>
    <xs:enumeration value="Sexuelle_NÖTIGUNG">
     <xs:annotation>
-     <xs:documentation source="1">3:f:h:</xs:documentation>
+     <xs:documentation source="1">2:h:</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Sexuelle_NÖTIGUNG_ablehnen">
     <xs:annotation>
-     <xs:documentation source="1">3:f:h:</xs:documentation>
+     <xs:documentation source="1">2:H:h:</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -2208,6 +2215,12 @@
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
+   <xs:enumeration value="Sich_vornehm_verhalten">
+    <xs:annotation>
+     <xs:documentation source="1">0:H</xs:documentation>
+     <xs:documentation source="2"/>
+    </xs:annotation>
+   </xs:enumeration>
    <xs:enumeration value="Sich_ZURÜCKZIEHEN">
     <xs:annotation>
      <xs:documentation source="1">2:h</xs:documentation>
@@ -2222,7 +2235,7 @@
    </xs:enumeration>
    <xs:enumeration value="SONSTIGES_Beheben_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2288,13 +2301,13 @@
    </xs:enumeration>
    <xs:enumeration value="STALL_Ausmisten_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="3">1:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="STERBEN">
+   <xs:enumeration value="Sterben">
     <xs:annotation>
-     <xs:documentation source="1">2:h</xs:documentation>
+     <xs:documentation source="1">0:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -2306,7 +2319,7 @@
    </xs:enumeration>
    <xs:enumeration value="STERBEN_Beheben_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2348,25 +2361,25 @@
    </xs:enumeration>
    <xs:enumeration value="SUBTILE_Beeinträchtigungswahrnehmung">
     <xs:annotation>
-     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">vervollständigt durch "Sachverhalt_aus_der_Vergangenheit_aufklären"</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="SUBTILE_Geschmackswahrnehmung">
     <xs:annotation>
-     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">vervollständigt durch "Sachverhalt_aus_der_Vergangenheit_aufklären"</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="SUBTILE_Herkunftswahrnehmung">
     <xs:annotation>
-     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">vervollständigt durch "Sachverhalt_aus_der_Vergangenheit_aufklären"</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="SUBTILE_Konsequenzwahrnehmung">
     <xs:annotation>
-     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">vervollständigt durch "Sachverhalt_aus_der_Vergangenheit_aufklären"</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2384,7 +2397,7 @@
    </xs:enumeration>
    <xs:enumeration value="SURROGAT_Beheben_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2556,10 +2569,16 @@
      <xs:documentation source="2">H=Bonus</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
+   <xs:enumeration value="Tier_entkommen">
+    <xs:annotation>
+     <xs:documentation source="1">1:F:f:HF:H:h</xs:documentation>
+     <xs:documentation source="2"/>
+    </xs:annotation>
+   </xs:enumeration>
    <xs:enumeration value="Tier_schlachten">
     <xs:annotation>
-     <xs:documentation source="1">0:h</xs:documentation>
-     <xs:documentation source="2"/>
+     <xs:documentation source="1">1:f:h</xs:documentation>
+     <xs:documentation source="2">f=Auftrag zulasten des idealtypischen Helden; h=Handlung und/oder Handlungskonsequenz zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Tiere_gegeneinander_kämpfen_lassen">
@@ -2576,7 +2595,7 @@
    </xs:enumeration>
    <xs:enumeration value="Tiere_HÜTEN_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2588,7 +2607,7 @@
    </xs:enumeration>
    <xs:enumeration value="Tiere_MÄSTEN_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2640,7 +2659,7 @@
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="TÖTUNG_vortäuschen">
+   <xs:enumeration value="Tötung_vortäuschen">
     <xs:annotation>
      <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Vortäuschung eines Handlungsbedarfs zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
@@ -2654,13 +2673,13 @@
    </xs:enumeration>
    <xs:enumeration value="TRAUM_abtretten">
     <xs:annotation>
-     <xs:documentation source="1">2:f:h</xs:documentation>
+     <xs:documentation source="1">2:h</xs:documentation>
      <xs:documentation source="2">f=vom Bösen gefordert; h=abtreten folgt</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="TRAUM_Abtretten_ablehnen">
     <xs:annotation>
-     <xs:documentation source="1">2:f:h</xs:documentation>
+     <xs:documentation source="1">2:H</xs:documentation>
      <xs:documentation source="2">f=vom Bösen gefordert; h=abtreten folgt</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2708,7 +2727,7 @@
    </xs:enumeration>
    <xs:enumeration value="Umgang_mit der_außergewöhnlichen_Votivgabe">
     <xs:annotation>
-     <xs:documentation source="1">1::F:f:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">1:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -2720,8 +2739,14 @@
    </xs:enumeration>
    <xs:enumeration value="Umgang_mit_dem_Kindermord">
     <xs:annotation>
-     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">1:F:f:Ff:H:h:Hh</xs:documentation>
      <xs:documentation source="2">F/f=erforderlich; H/h=Akzeptieren</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="Umgang_mit_dem_Menschenhandel">
+    <xs:annotation>
+     <xs:documentation source="1">1:f:h</xs:documentation>
+     <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Umgang_mit_dem_Rendezvous">
@@ -2740,6 +2765,12 @@
     <xs:annotation>
      <xs:documentation source="1">1:F:f:H:h:HF</xs:documentation>
      <xs:documentation source="2">F/f=Herausforderung; H/h=Bewältigung/Misslingen; HF/hf=Handlungsanweisung</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="Umgang_mit_der_Bitte_um_Almosen">
+    <xs:annotation>
+     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
+     <xs:documentation source="2">F/f=Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Umgang_mit_der_Geheimsprachen">
@@ -2764,18 +2795,6 @@
     <xs:annotation>
      <xs:documentation source="1">1:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F=Eingeladen werden; H/h=Besuchen</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Umgang_mit_Gier_und_Neid">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
-     <xs:documentation source="2">F/f=Auslösen; H/h=Reagieren</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Umgang_mit_Neugier">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
-     <xs:documentation source="2">F/f=Auslösen; H/h=Reagieren</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Umgang_mit_Respektlosigkeit">
@@ -2840,7 +2859,7 @@
    </xs:enumeration>
    <xs:enumeration value="UNGEWOLLTE_VERLOBUNG_akzeptieren">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:F:f:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -2852,7 +2871,7 @@
    </xs:enumeration>
    <xs:enumeration value="Ungewünschtes_Wesen_beseitigen">
     <xs:annotation>
-     <xs:documentation source="1">1:hf:f</xs:documentation>
+     <xs:documentation source="1">1:hf:f:H:h</xs:documentation>
      <xs:documentation source="2">hf=Handlungsanweisung; f=Auftrag gefolgt durch die konkrete Schädigung - h, z.B. h:Aussetzen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -2942,13 +2961,13 @@
    </xs:enumeration>
    <xs:enumeration value="VERFÜHRUNG_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="VERGESSEN_werden">
     <xs:annotation>
-     <xs:documentation source="1"/>
+     <xs:documentation source="1">2:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3030,12 +3049,6 @@
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Vermittlung">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:H</xs:documentation>
-     <xs:documentation source="2">F=Auftrag zur Vermittlung; H/h=Handlung mit (H) oder ohne (h) Erfolg</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
    <xs:enumeration value="VERSCHLINGEN">
     <xs:annotation>
      <xs:documentation source="1">2:h</xs:documentation>
@@ -3048,13 +3061,13 @@
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Versöhnung">
+   <xs:enumeration value="Versöhnung_statt_Bestrafung">
     <xs:annotation>
      <xs:documentation source="1">0:H:h</xs:documentation>
-     <xs:documentation source="2"/>
+     <xs:documentation source="2">H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Verstecken_als_Rettung">
+   <xs:enumeration value="Verstecken_als_Schutz">
     <xs:annotation>
      <xs:documentation source="1">0:H</xs:documentation>
      <xs:documentation source="2"/>
@@ -3068,31 +3081,31 @@
    </xs:enumeration>
    <xs:enumeration value="VERSTECKWETTE_am_Körper">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Verstecken; H/h=Erfolg/Misslingen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="VERSTECKWETTE_im_Himmel">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Verstecken; H/h=Erfolg/Misslingen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="VERSTECKWETTE_im_Wald">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Verstecken; H/h=Erfolg/Misslingen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="VERSTECKWETTE_im_Wasser">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Verstecken; H/h=Erfolg/Misslingen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="VERSTECKWETTE_unter_der_Erde">
     <xs:annotation>
-     <xs:documentation source="1">2:F:f:H:h</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Verstecken; H/h=Erfolg/Misslingen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -3122,8 +3135,8 @@
    </xs:enumeration>
    <xs:enumeration value="Vertrag_BRAUT_FÜR_HILFE_abschließen">
     <xs:annotation>
-     <xs:documentation source="1">2:F:HF</xs:documentation>
-     <xs:documentation source="2">F=Es handelt sich um das Versprechen der Jungfrau zu Braut, ohne dabei sich jemand um sie bewirbt; HF=HF=Handlungsanweisung wie bzw. dass man das tut</xs:documentation>
+     <xs:documentation source="1">2:F:HF:H:h</xs:documentation>
+     <xs:documentation source="2">F=Es handelt sich um das Versprechen der Jungfrau zu Braut, ohne dabei sich jemand um sie bewirbt; HF=HF=Handlungsanweisung wie bzw. dass man das tut; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Vertrag_BRAUT_FÜR_HILFE_erfüllen">
@@ -3147,7 +3160,7 @@
 
    <xs:enumeration value="Vertrag_DIENST_FÜR_LOHN_abschließen">
     <xs:annotation>
-     <xs:documentation source="1">2:F</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3159,7 +3172,7 @@
    </xs:enumeration>
    <xs:enumeration value="Vertrag_DIENST_FÜR_THRON_abschließen">
     <xs:annotation>
-     <xs:documentation source="1">2:F</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3171,7 +3184,7 @@
    </xs:enumeration>
    <xs:enumeration value="Vertrag_KIND_ABTRETEN_abschließen">
     <xs:annotation>
-     <xs:documentation source="1">2:f</xs:documentation>
+     <xs:documentation source="1">3:f:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3183,20 +3196,20 @@
    </xs:enumeration>
    <xs:enumeration value="Vertrag_KIND_AUSZUBILDEN_abschließen">
     <xs:annotation>
-     <xs:documentation source="1">2:F</xs:documentation>
+     <xs:documentation source="1">2:F:H</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Vertrag_KIND_AUSZUBILDEN_erfüllen">
     <xs:annotation>
-     <xs:documentation source="1">3:H:h</xs:documentation>
+     <xs:documentation source="1">2:H:h</xs:documentation>
      <xs:documentation source="2">H=ja, h=nein</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
 
    <xs:enumeration value="Vertrag_LUKRATIVES_GESCHEFT_abschließen">
     <xs:annotation>
-     <xs:documentation source="1">2:F</xs:documentation>
+     <xs:documentation source="1">3:F:f:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3206,15 +3219,9 @@
      <xs:documentation source="2">F/f=Auftrag/Forderung; H/h=mit der Vereinbarung Fertig werden</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Vertrauen_beweisen">
-    <xs:annotation>
-     <xs:documentation source="1">1:F:f:H:h</xs:documentation>
-     <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
    <xs:enumeration value="VERTREIBUNG">
     <xs:annotation>
-     <xs:documentation source="1">2:h</xs:documentation>
+     <xs:documentation source="1">3:f:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3242,13 +3249,7 @@
      <xs:documentation source="2">F=Um die Hilfe bitten; H=Lösung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Vorgang_deuten">
-    <xs:annotation>
-     <xs:documentation source="1">0:H:h</xs:documentation>
-     <xs:documentation source="2"/>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Vorhersage_von_GEFAHR_oder_Grund_für_die_SUBTILE_Wahrnehmung_verlangen">
+<xs:enumeration value="Vorhersage_von_GEFAHR_oder_Grund_für_die_SUBTILE_Wahrnehmung_verlangen">
     <xs:annotation>
      <xs:documentation source="1">2:F:f</xs:documentation>
      <xs:documentation source="2"/>
@@ -3304,7 +3305,7 @@
    </xs:enumeration>
    <xs:enumeration value="WARE_herstellen_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -3362,13 +3363,7 @@
      <xs:documentation source="2">HF=Handlungsanweisung als Bonus</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="Wegweisung_mit_Alternativen">
-    <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
-     <xs:documentation source="2">HF/hf=Handlungsanweisung; H/h:Folgen/ablehnen</xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
-   <xs:enumeration value="Weihe">
+<xs:enumeration value="Weihe">
     <xs:annotation>
      <xs:documentation source="1">1.F:f:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Anordnung, H/h=Durchführung</xs:documentation>
@@ -3400,7 +3395,7 @@
    </xs:enumeration>
    <xs:enumeration value="WETTBEWERB_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -3424,7 +3419,7 @@
    </xs:enumeration>
    <xs:enumeration value="WETTKAMPF_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="3">1:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -3436,7 +3431,7 @@
    </xs:enumeration>
    <xs:enumeration value="WETTLAUF_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="3">1:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -3490,7 +3485,7 @@
    </xs:enumeration>
    <xs:enumeration value="Wunderbare_Mittel_zur_EMPFÄNGNIS_einsetzen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:F:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:F:H:h</xs:documentation>
      <xs:documentation source="3"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3514,7 +3509,7 @@
    </xs:enumeration>
    <xs:enumeration value="WUNSCHERFÜLLENDES_Zaubermittel_einsetzen">
     <xs:annotation>
-     <xs:documentation source="1">3:MF:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3544,7 +3539,7 @@
    </xs:enumeration>
    <xs:enumeration value="Zaubermittel_für_die_Änderung_der_EXISTENZFORM_einsetzen">
     <xs:annotation>
-     <xs:documentation source="1">2:HF:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:H:h</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3652,7 +3647,7 @@
    </xs:enumeration>
    <xs:enumeration value="ZOLLERHEBUNG_Vollstrecken_angehen">
     <xs:annotation>
-     <xs:documentation source="1">1:HF:hf:H:h</xs:documentation>
+     <xs:documentation source="1">3:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
@@ -3664,7 +3659,7 @@
    </xs:enumeration>
    <xs:enumeration value="Zu_Beauftragungen_anregen">
     <xs:annotation>
-     <xs:documentation source="1">0:F:f</xs:documentation>
+     <xs:documentation source="1">0:HF:hf</xs:documentation>
      <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
@@ -3696,6 +3691,12 @@
     <xs:annotation>
      <xs:documentation source="1">3:F:f:HF:hf:H:h</xs:documentation>
      <xs:documentation source="2">F/f=Handlungsbedarf oder/und Auftrag zugünsten/zulasten des idealtypischen Helden; HF/hf=Handlungsanweisung zugünsten/zulasten des idealtypischen Helden; H/h=Handlung und/oder Handlungskonsequenz zugünsten/zulasten des idealtypischen Helden.</xs:documentation>
+    </xs:annotation>
+   </xs:enumeration>
+   <xs:enumeration value="Zusage_erpressen">
+    <xs:annotation>
+     <xs:documentation source="1">1:HF:H:h</xs:documentation>
+     <xs:documentation source="2"/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="Zusammenbringen_aller_Handlungsträger">

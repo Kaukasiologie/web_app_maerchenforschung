@@ -14,10 +14,11 @@
 <xs:enumeration value="H"/>
    
 <xs:enumeration value="hf"/>
-<xs:enumeration value="HF"/>  
-    
-<xs:enumeration value="Hh"/>
+<xs:enumeration value="HF"/> 
+ <xs:enumeration value="Hh"/>
   
+<xs:enumeration value="HhFf"/>  
+    
 <xs:enumeration value="N"/>
 
 </xs:restriction>

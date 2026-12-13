@@ -12,7 +12,8 @@
  </xs:attribute>
  <xs:simpleType name="ana">
   <xs:restriction base="xs:normalizedString">
-   <xs:enumeration value="atest"/>
+
+   <xs:enumeration value="N"/>
    <xs:enumeration value="N Nullwert (0)">
     <xs:annotation>
      <xs:documentation>Nullwert. Noch nicht annotierte Eigenschaft. </xs:documentation>
@@ -24,16 +25,10 @@
      <xs:documentation>Tag für den provisorisch extrahierten Inhalt.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
-   <xs:enumeration value="N"/>
-   <xs:enumeration value="aEu Epos unklar welches">
-    <xs:annotation>
-     <xs:documentation> </xs:documentation>
-    </xs:annotation>
-   </xs:enumeration>
    <xs:enumeration value="aEu"/>
    <xs:enumeration value="aE1 Epos Der Recke im Tigerfell">
     <xs:annotation>
-     <xs:documentation>Nationalepos Georgiens, 12. Jahrhundert</xs:documentation>
+     <xs:documentation>Nationalepos Georgiens, 12. Jahrhundert. „Der Recke im Tigerfell“ (georgisch ვეფხისტყაოსანი) von Schota Rustaweli erzählt von dem Ritter Tariel, der seine Geliebte Nestan-Darejan verliert und sich verzweifelt auf die Suche nach ihr begibt. Der Ritter Awthandil hilft ihm dabei. Gemeinsam überwinden sie zahlreiche Gefahren und Kämpfe, bis Nestan befreit wird und die Liebenden wieder vereint sind.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="aE1"/>
@@ -49,7 +44,9 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="aE3"/>
-   <xs:enumeration value="aE4 Narten Epos"/>
+   <xs:enumeration value="aE4 Narten Epos">
+<xs:annotation><xs:documentation></xs:documentation></xs:annotation></xs:enumeration>
+
    <xs:enumeration value="aE4"/>
    <xs:enumeration value="aE5 Epos: Tahir und Zuhra (Dastan)">
     <xs:annotation>
@@ -65,59 +62,59 @@
    <xs:enumeration value="fIn"/>
    <xs:enumeration value="a1 Fischdiebstahl">
     <xs:annotation>
-     <xs:documentation>Held fängt oder besitzt einen großen Fisch → Fisch wird von einem Dieb oder Tier gestohlen → Entdeckung des Diebstahls → Verfolgung des Diebes → Konfrontation mit dem Täter → Rückgewinnung des Fisches oder Bestrafung des Diebes → Wiederherstellung der gerechten Ordnung</xs:documentation>
+     <xs:documentation>Held fängt oder besitzt einen großen Fisch - Fisch wird von einem Dieb oder Tier gestohlen - Entdeckung des Diebstahls - Verfolgung des Diebes - Konfrontation mit dem Täter - Rückgewinnung des Fisches oder Bestrafung des Diebes - Wiederherstellung der gerechten Ordnung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a1"/>
    <xs:enumeration value="a2 Schwanzfischer">
     <xs:annotation>
-     <xs:documentation>Fischer versucht Fische mit ungewöhnlicher Methode zu fangen → Glaube an eine törichte Fanglist → Ausführen der falschen Handlung → unerwartetes Missgeschick → Fischer gerät in eine komische oder gefährliche Lage → Aufdeckung der Dummheit → Spott über die misslungene List</xs:documentation>
+     <xs:documentation>Fischer versucht Fische mit ungewöhnlicher Methode zu fangen - Glaube an eine törichte Fanglist - Ausführen der falschen Handlung - unerwartetes Missgeschick - Fischer gerät in eine komische oder gefährliche Lage - Aufdeckung der Dummheit - Spott über die misslungene List</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a2"/>
    <xs:enumeration value="a2A Torn-Off Tails"/>
    <xs:enumeration value="a2A"/>
-   <xs:enumeration value="a2D Platzhalter"/>
+   <xs:enumeration value="a2D Wolf (Bear) Persuaded to Turn in Wind / The New Tail"/>
    <xs:enumeration value="a2D"/>
    <xs:enumeration value="a3 Vorgetäuschte Verletzung">
     <xs:annotation>
-     <xs:documentation>Figur täuscht Verletzung oder Krankheit vor → Erregung von Mitleid und Hilfsbereitschaft → Gewinn eines Vorteils durch Täuschung → vorübergehender Erfolg der List → Entdeckung der Wahrheit → Entlarvung des Betrügers → Verlust des Vorteils oder Bestrafung</xs:documentation>
+     <xs:documentation>Figur täuscht Verletzung oder Krankheit vor - Erregung von Mitleid und Hilfsbereitschaft - Gewinn eines Vorteils durch Täuschung - vorübergehender Erfolg der List - Entdeckung der Wahrheit - Entlarvung des Betrügers - Verlust des Vorteils oder Bestrafung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a3"/>
    <xs:enumeration value="a4 Kranke trägt den Gesunden">
     <xs:annotation>
-     <xs:documentation>Schwacher/Kranker erscheint hilflos → Bitte um Hilfe durch einen Stärkeren/Gesunden → Stärkerer trägt oder unterstützt den Schwachen → Schwacher nutzt die Situation zu seinem Vorteil → Enthüllung der List oder unerwartete Wendung → Sieg der Klugheit über die Stärke</xs:documentation>
+     <xs:documentation>Schwacher/Kranker erscheint hilflos - Bitte um Hilfe durch einen Stärkeren/Gesunden - Stärkerer trägt oder unterstützt den Schwachen - Schwacher nutzt die Situation zu seinem Vorteil - Enthüllung der List oder unerwartete Wendung - Sieg der Klugheit über die Stärke</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a4"/>
    <xs:enumeration value="a5 Biß in die Wurzel">
     <xs:annotation>
-     <xs:documentation>Figur versucht durch List einen Vorteil zu gewinnen → Verbergen oder Täuschen mit Hilfe einer Wurzel/Gegenstandes → Gegner wird durch die Täuschung angelockt → Biss in die Wurzel oder Angriff auf die vermeintliche Beute → Aufdeckung der List → unerwartete Wendung → Sieg der Klugheit über die Stärke</xs:documentation>
+     <xs:documentation>Figur versucht durch List einen Vorteil zu gewinnen - Verbergen oder Täuschen mit Hilfe einer Wurzel/Gegenstandes - Gegner wird durch die Täuschung angelockt - Biss in die Wurzel oder Angriff auf die vermeintliche Beute - Aufdeckung der List - unerwartete Wendung - Sieg der Klugheit über die Stärke</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a5"/>
    <xs:enumeration value="a6 Überreden zum Sprechen">
     <xs:annotation>
-     <xs:documentation>Figur beschließt zu schweigen oder darf nicht sprechen → andere Figur versucht, sie zum Reden zu bringen → Anwendung von Fragen, List oder Provokation → Schweigender gibt eine Antwort → verborgenes Wissen oder Geheimnis wird offenbart → Verlust des Vorteils oder unerwartete Folge → Triumph der Überredungskunst</xs:documentation>
+     <xs:documentation>Figur beschließt zu schweigen oder darf nicht sprechen - andere Figur versucht, sie zum Reden zu bringen - Anwendung von Fragen, List oder Provokation - Schweigender gibt eine Antwort - verborgenes Wissen oder Geheimnis wird offenbart - Verlust des Vorteils oder unerwartete Folge - Triumph der Überredungskunst</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a6"/>
    <xs:enumeration value="a7 Drei Namen sagen">
     <xs:annotation>
-     <xs:documentation>Besitz eines Geheimnisses oder einer besonderen Macht → drei verborgene Namen sichern den Vorteil → Gegner versucht, die Namen zu erfahren → Suche und Beobachtung → Entdeckung der drei Namen → Aussprechen der Namen → Verlust des Geheimnisses oder der Macht → Überwindung des Gegners durch Wissen</xs:documentation>
+     <xs:documentation>Besitz eines Geheimnisses oder einer besonderen Macht - drei verborgene Namen sichern den Vorteil - Gegner versucht, die Namen zu erfahren - Suche und Beobachtung - Entdeckung der drei Namen - Aussprechen der Namen - Verlust des Geheimnisses oder der Macht - Überwindung des Gegners durch Wissen</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a7"/>
    <xs:enumeration value="a8 Schönheitskur">
     <xs:annotation>
-     <xs:documentation>Person strebt nach größerer Schönheit → Annahme einer besonderen Schönheitskur oder eines Wundermittels → Vertrauen auf ein falsches Versprechen → Durchführung der Behandlung → unerwartetes Scheitern oder Schaden → Aufdeckung der Täuschung → Bestrafung von Eitelkeit oder Leichtgläubigkeit</xs:documentation>
+     <xs:documentation>Person strebt nach größerer Schönheit - Annahme einer besonderen Schönheitskur oder eines Wundermittels - Vertrauen auf ein falsches Versprechen - Durchführung der Behandlung - unerwartetes Scheitern oder Schaden - Aufdeckung der Täuschung - Bestrafung von Eitelkeit oder Leichtgläubigkeit</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a8"/>
    <xs:enumeration value="a9 Der unreelle Partner">
     <xs:annotation>
-     <xs:documentation>Aufbau einer Verbindung mit einem scheinbar geeigneten Partner → Partner erweist sich als betrügerisch/unzuverlässig → Täuschung über Identität oder Absichten → Ausnutzung des Vertrauens → Entdeckung der Wahrheit → Entlarvung des unreellen Partners → Trennung oder Bestrafung des Betrügers → Wiederherstellung der Ordnung</xs:documentation>
+     <xs:documentation>Aufbau einer Verbindung mit einem scheinbar geeigneten Partner - Partner erweist sich als betrügerisch/unzuverlässig - Täuschung über Identität oder Absichten - Ausnutzung des Vertrauens - Entdeckung der Wahrheit - Entlarvung des unreellen Partners - Trennung oder Bestrafung des Betrügers - Wiederherstellung der Ordnung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a9"/>
@@ -127,25 +124,25 @@
    <xs:enumeration value="a10***"/>
    <xs:enumeration value="a15 Der Fuchs als Pate">
     <xs:annotation>
-     <xs:documentation>Fuchs übernimmt die Rolle eines Paten oder Helfers → scheinbare Fürsorge und Vertrauensgewinn → verborgene eigennützige Absichten → Versuch, das Vertrauen auszunutzen → Entdeckung der List → Entlarvung oder Bestrafung des Fuchses → Wiederherstellung der Ordnung</xs:documentation>
+     <xs:documentation>Fuchs übernimmt die Rolle eines Paten oder Helfers - scheinbare Fürsorge und Vertrauensgewinn - verborgene eigennützige Absichten - Versuch, das Vertrauen auszunutzen - Entdeckung der List - Entlarvung oder Bestrafung des Fuchses - Wiederherstellung der Ordnung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a15"/>
-   <xs:enumeration value="a15* Platzhalter"/>
+   <xs:enumeration value="a15* The Fox Entices the Wolf Away from His Booty"/>
    <xs:enumeration value="a15*"/>
    <xs:enumeration value="a20A Tiere fressen einander">
     <xs:annotation>
-     <xs:documentation>Starkes Tier bedroht schwächere Tiere → Versuch, andere Tiere zu fressen → Einschüchterung oder Täuschung der Opfer → bedrohte Tiere suchen Rettung → Anwendung einer List oder Gegenlist → Überwindung des Angreifers → Bestrafung des räuberischen Tieres → Wiederherstellung der Ordnung</xs:documentation>
+     <xs:documentation>Starkes Tier bedroht schwächere Tiere - Versuch, andere Tiere zu fressen - Einschüchterung oder Täuschung der Opfer - bedrohte Tiere suchen Rettung - Anwendung einer List oder Gegenlist - Überwindung des Angreifers - Bestrafung des räuberischen Tieres - Wiederherstellung der Ordnung</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a20A"/>
-   <xs:enumeration value="a20C Platzhalter"/>
+   <xs:enumeration value="a20C Tiere fressen einander"/>
    <xs:enumeration value="a20C"/>
-   <xs:enumeration value="a20D* Platzhalter"/>
+   <xs:enumeration value="a20D* Tiere fressen einander"/>
    <xs:enumeration value="a20D*"/>
    <xs:enumeration value="a21 Die eigenen Eingeweide fressen">
     <xs:annotation>
-     <xs:documentation>Figur wird durch eine List getäuscht → Glaube an einen vermeintlichen Vorteil → Ausführen einer selbstschädigenden Handlung → Figur richtet Schaden gegen sich selbst → Verlust des Vorteils → Entlarvung der Dummheit oder Gier → Triumph der List über die Torheit</xs:documentation>
+     <xs:documentation>Figur wird durch eine List getäuscht - Glaube an einen vermeintlichen Vorteil - Ausführen einer selbstschädigenden Handlung - Figur richtet Schaden gegen sich selbst - Verlust des Vorteils - Entlarvung der Dummheit oder Gier - Triumph der List über die Torheit</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a21"/>
@@ -227,9 +224,9 @@
    <xs:enumeration value="a71"/>
    <xs:enumeration value="a72 Kranke trägt den Gesunden"/>
    <xs:enumeration value="a72"/>
-   <xs:enumeration value="a72D Platzhalter"/>
-   <xs:enumeration value="a72D"/>
-   <xs:enumeration value="a72D* Platzhalter"/>
+   <xs:enumeration value="a72C* The Hare Instructs His Sons/The Hare Emancipates Her Children"/>
+   <xs:enumeration value="a72C*"/>
+   <xs:enumeration value="a72D* Tales about Hares (Rabbits)"/>
    <xs:enumeration value="a72D*"/>
    <xs:enumeration value="a73 Wache blenden"/>
    <xs:enumeration value="a73"/>
@@ -253,7 +250,7 @@
    <xs:enumeration value="a93"/>
    <xs:enumeration value="a100 Der alte Hund"/>
    <xs:enumeration value="a100"/>
-   <xs:enumeration value="a101 Platzhalter"/>
+   <xs:enumeration value="a101 Der alte Hund"/>
    <xs:enumeration value="a101"/>
    <xs:enumeration value="a102 Hund als Schuhmacher"/>
    <xs:enumeration value="a102"/>
@@ -273,7 +270,7 @@
    <xs:enumeration value="a111A"/>
    <xs:enumeration value="a112 Feldmaus und Stadtmaus"/>
    <xs:enumeration value="a112"/>
-   <xs:enumeration value="a113 Platzhalter"/>
+   <xs:enumeration value="a113 The Mice Choose Cat as King"/>
    <xs:enumeration value="a113"/>
    <xs:enumeration value="a118 Pferd erschreckt den Löwen"/>
    <xs:enumeration value="a118"/>
@@ -281,15 +278,17 @@
    <xs:enumeration value="a120"/>
    <xs:enumeration value="a121 Wolfsturm"/>
    <xs:enumeration value="a121"/>
-   <xs:enumeration value="a122A Platzhalter"/>
+   <xs:enumeration value="a122 The Wolf Loses His Prey / Animal Loses His Prey Because His Victim Can Escape by False Plea"/>
+   <xs:enumeration value="a122"/>
+   <xs:enumeration value="a122A Wolf verliert seine Beute"/>
    <xs:enumeration value="a122A"/>
-   <xs:enumeration value="a122B* Platzhalter"/>
+   <xs:enumeration value="a122B* The Suirrel Persuades the Fox to Pray before Eating"/>
    <xs:enumeration value="a122B*"/>
    <xs:enumeration value="a122C The Sheep Pepsuades the Wolf to Sing"/>
    <xs:enumeration value="a122C"/>
    <xs:enumeration value="a122D Wolf verliert seine Beute"/>
    <xs:enumeration value="a122D"/>
-   <xs:enumeration value="a122F Platzhalter"/>
+   <xs:enumeration value="a122F Dick und Fett"/>
    <xs:enumeration value="a122F"/>
    <xs:enumeration value="a122M* Der Steinbock läuft in den Magen des Wolfs hinein"/>
    <xs:enumeration value="a122M*"/>
@@ -309,9 +308,9 @@
    <xs:enumeration value="a126"/>
    <xs:enumeration value="a130 Tiere auf Wanderschaft"/>
    <xs:enumeration value="a130"/>
-   <xs:enumeration value="a130A Platzhalter"/>
+   <xs:enumeration value="a130A Hausbau der Tiere"/>
    <xs:enumeration value="a130A"/>
-   <xs:enumeration value="a130B Platzhalter"/>
+   <xs:enumeration value="a130B Fleeing Animals Theatened with Death"/>
    <xs:enumeration value="a130B"/>
    <xs:enumeration value="a133* The Goat Carries the Snake over Stream"/>
    <xs:enumeration value="a133*"/>
@@ -353,11 +352,11 @@
    <xs:enumeration value="a175"/>
    <xs:enumeration value="a177 Dieb und Tiger"/>
    <xs:enumeration value="a177"/>
-   <xs:enumeration value="a178 Platzhalter"/>
+   <xs:enumeration value="a178 The Faithful Animal Rashly Killed"/>
    <xs:enumeration value="a178"/>
    <xs:enumeration value="a179 Was der Bär dem sich Totstellenden ins Ohr flüstert"/>
    <xs:enumeration value="a179"/>
-   <xs:enumeration value="a179* Platzhalter"/>
+   <xs:enumeration value="a179* Tales about Men and Bears"/>
    <xs:enumeration value="a179*"/>
    <xs:enumeration value="a200 Privileg der Hunde"/>
    <xs:enumeration value="a200"/>
@@ -377,7 +376,7 @@
    <xs:enumeration value="a207B"/>
    <xs:enumeration value="a207C Glocke der Gerechtigkeit"/>
    <xs:enumeration value="a207C"/>
-   <xs:enumeration value="a210 Platzhalter"/>
+   <xs:enumeration value="a210 Tiere auf Wanderschaft"/>
    <xs:enumeration value="a210"/>
    <xs:enumeration value="a211 Die Last des Esels"/>
    <xs:enumeration value="a211"/>
@@ -393,7 +392,7 @@
    <xs:enumeration value="a217"/>
    <xs:enumeration value="a219** Platzhalter"/>
    <xs:enumeration value="a219**"/>
-   <xs:enumeration value="a219E** Platzhalter"/>
+   <xs:enumeration value="a219E** The Hen that Laid the Golden Eggs"/>
    <xs:enumeration value="a219E**"/>
    <xs:enumeration value="a220 Parlament der Vögel"/>
    <xs:enumeration value="a220"/>
@@ -494,7 +493,7 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a301"/>
-   <xs:enumeration value="a301A Platzhalter">
+   <xs:enumeration value="a301A Die drei geraubten Prinzessinnen">
     <xs:annotation>
      <xs:documentation/>
     </xs:annotation>
@@ -588,13 +587,13 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a313*"/>
-   <xs:enumeration value="a313E* Platzhalter">
+   <xs:enumeration value="a313E* Girl Flees from Brother who Wants to Marry Her / The Sister’s Flight">
     <xs:annotation>
      <xs:documentation/>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a313E*"/>
-   <xs:enumeration value="a313H* Platzhalter">
+   <xs:enumeration value="a313H* Magische Flucht">
     <xs:annotation>
      <xs:documentation/>
     </xs:annotation>
@@ -612,11 +611,11 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a314A"/>
-   <xs:enumeration value="a314A* Platzhalter"/>
+   <xs:enumeration value="a314A* The Bullock-savior / Animal as Helper in Flight"/>
    <xs:enumeration value="a314A*"/>
    <xs:enumeration value="a315 Die treulose Schwester">
     <xs:annotation>
-     <xs:documentation>Kernstruktur: Bruder und Schwester → Begegnung mit Unhold → Verrat der Schwester → gefährliche Aufgaben → Hilfe der verschonten Tiere → Gefangenschaft/Todesgefahr → Rettung und Bestrafung der Verräterin.</xs:documentation>
+     <xs:documentation>Kernstruktur: Bruder und Schwester - Begegnung mit Unhold - Verrat der Schwester - gefährliche Aufgaben - Hilfe der verschonten Tiere - Gefangenschaft/Todesgefahr - Rettung und Bestrafung der Verräterin.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a315"/>
@@ -660,7 +659,7 @@
    <xs:enumeration value="a325*"/>
    <xs:enumeration value="a326 Fürchten lernen">
     <xs:annotation>
-     <xs:documentation>Kernstruktur: Furchtloser Jüngling → Wunsch, das Fürchten zu lernen → Begegnungen mit Geistern/Unheimlichem → Aufenthalt im Spukschloss → mehrere Prüfungen ohne Angst → unerwartete Erfahrung → Erlernen der Furcht → Belohnung/Ehe.</xs:documentation>
+     <xs:documentation>Kernstruktur: Furchtloser Jüngling - Wunsch, das Fürchten zu lernen - Begegnungen mit Geistern/Unheimlichem - Aufenthalt im Spukschloss - mehrere Prüfungen ohne Angst - unerwartete Erfahrung - Erlernen der Furcht - Belohnung/Ehe.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a326"/>
@@ -730,11 +729,11 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a332"/>
-   <xs:enumeration value="a332C* Platzhalter"/>
+   <xs:enumeration value="a332C* The Bullock-savior / Animal as Helper in Flight"/>
    <xs:enumeration value="a332C*"/>
    <xs:enumeration value="a333 Rotkäppchen">
     <xs:annotation>
-     <xs:documentation>Kind → Auftrag, zur Großmutter zu gehen → Begegnung mit dem Wolf → Abweichen vom Weg → Wolf gelangt zuerst zur Großmutter → Wolf verschlingt die Großmutter → Wolf verkleidet sich als Großmutter → Kind wird getäuscht und verschlungen → Rettung durch den Jäger → Tod des Wolfes → Warnung vor Ungehorsam und Fremden.</xs:documentation>
+     <xs:documentation>Kind - Auftrag, zur Großmutter zu gehen - Begegnung mit dem Wolf - Abweichen vom Weg - Wolf gelangt zuerst zur Großmutter - Wolf verschlingt die Großmutter - Wolf verkleidet sich als Großmutter - Kind wird getäuscht und verschlungen - Rettung durch den Jäger - Tod des Wolfes - Warnung vor Ungehorsam und Fremden.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a333"/>
@@ -758,25 +757,25 @@
    <xs:enumeration value="a360"/>
    <xs:enumeration value="a361 Bärenhäuter">
     <xs:annotation>
-     <xs:documentation>Armer Soldat/Jüngling → Pakt mit dem Teufel → Bedingung: mehrere Jahre nicht waschen, rasieren oder Kleidung wechseln und Bärenfell tragen → Leben als verwahrloster Bärenhäuter → Einhaltung der Frist → Erwerb von Reichtum → Hilfe für eine arme Familie → Verlobung mit einer Tochter → Ende der Frist → Rückkehr zur ursprünglichen Gestalt → Anerkennung und Heirat → Bestrafung derjenigen, die ihn wegen seines Aussehens zurückweist.</xs:documentation>
+     <xs:documentation>Armer Soldat/Jüngling - Pakt mit dem Teufel - Bedingung: mehrere Jahre nicht waschen, rasieren oder Kleidung wechseln und Bärenfell tragen - Leben als verwahrloster Bärenhäuter - Einhaltung der Frist - Erwerb von Reichtum - Hilfe für eine arme Familie - Verlobung mit einer Tochter - Ende der Frist - Rückkehr zur ursprünglichen Gestalt - Anerkennung und Heirat - Bestrafung derjenigen, die ihn wegen seines Aussehens zurückweist.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a361"/>
    <xs:enumeration value="a363 Vampir">
     <xs:annotation>
-     <xs:documentation>Tod eines Mannes → Rückkehr als Vampir/Wiedergänger → nächtliche Heimsuchung der Lebenden → Entzug ihrer Lebenskraft → Erkrankung oder Tod der Betroffenen → Erkennen der übernatürlichen Ursache → Öffnung des Grabes → Identifizierung des Vampirs → Vernichtung des Leichnams → Ende der Heimsuchung.</xs:documentation>
+     <xs:documentation>Tod eines Mannes - Rückkehr als Vampir/Wiedergänger - nächtliche Heimsuchung der Lebenden - Entzug ihrer Lebenskraft - Erkrankung oder Tod der Betroffenen - Erkennen der übernatürlichen Ursache - Öffnung des Grabes - Identifizierung des Vampirs - Vernichtung des Leichnams - Ende der Heimsuchung.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a363"/>
    <xs:enumeration value="a365 Lenore">
     <xs:annotation>
-     <xs:documentation>Verlobter kehrt vom Krieg nicht zurück → Geliebte wartet vergeblich → nächtliche Erscheinung des vermeintlich zurückgekehrten Bräutigams → Aufforderung zum gemeinsamen Ritt → nächtlicher Ritt durch unheimliche Landschaft → Erkenntnis, dass der Bräutigam tot ist → Ankunft am Friedhof/Grab → Konfrontation mit dem Tod → Tod oder Mitnahme der Geliebten ins Jenseits.</xs:documentation>
+     <xs:documentation>Verlobter kehrt vom Krieg nicht zurück - Geliebte wartet vergeblich - nächtliche Erscheinung des vermeintlich zurückgekehrten Bräutigams - Aufforderung zum gemeinsamen Ritt - nächtlicher Ritt durch unheimliche Landschaft - Erkenntnis, dass der Bräutigam tot ist - Ankunft am Friedhof/Grab - Konfrontation mit dem Tod - Tod oder Mitnahme der Geliebten ins Jenseits.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a365"/>
    <xs:enumeration value="a366 Mann vom Galgen">
     <xs:annotation>
-     <xs:documentation>Verurteilung eines Mannes zum Tod → Hinrichtung am Galgen → Tod und Bestattung → Wiederkehr des Gehenkten → Heimsuchung einer nahestehenden Person → unheimliche Begegnung zwischen Lebenden und Toten → Aufdeckung des Zusammenhangs mit dem Galgen → endgültige Rückkehr des Toten ins Jenseits → Wiederherstellung der Totenruhe.</xs:documentation>
+     <xs:documentation>Verurteilung eines Mannes zum Tod - Hinrichtung am Galgen - Tod und Bestattung - Wiederkehr des Gehenkten - Heimsuchung einer nahestehenden Person - unheimliche Begegnung zwischen Lebenden und Toten - Aufdeckung des Zusammenhangs mit dem Galgen - endgültige Rückkehr des Toten ins Jenseits - Wiederherstellung der Totenruhe.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a366"/>
@@ -796,25 +795,25 @@
    <xs:enumeration value="a*390"/>
    <xs:enumeration value="a400 Mann auf der Suche nach der verlorenen Frau">
     <xs:annotation>
-     <xs:documentation>Trennung von Mann und Frau → Verlust/Entführung der Frau durch übernatürliche Macht → Aufbruch des Mannes zur Suche → Begegnungen und Hilfen auf der Reise → Hinweise auf den Aufenthaltsort der Frau → Reise in eine ferne oder verwunschene Welt → schwierige Aufgaben und Prüfungen → Überwindung der Hindernisse → Befreiung der Frau → Rückkehr → Wiedervereinigung des Ehepaares.</xs:documentation>
+     <xs:documentation>Trennung von Mann und Frau - Verlust/Entführung der Frau durch übernatürliche Macht - Aufbruch des Mannes zur Suche - Begegnungen und Hilfen auf der Reise - Hinweise auf den Aufenthaltsort der Frau - Reise in eine ferne oder verwunschene Welt - schwierige Aufgaben und Prüfungen - Überwindung der Hindernisse - Befreiung der Frau - Rückkehr - Wiedervereinigung des Ehepaares.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a400"/>
    <xs:enumeration value="a400* Schwanjungfrau">
     <xs:annotation>
-     <xs:documentation>Mann begegnet übernatürlicher Schwanjungfrau → Liebe und Heirat → auferlegtes Verbot/Geheimnis → Verletzung des Verbots → Schwanjungfrau nimmt Tiergestalt an und fliegt davon → Trennung der Eheleute → Mann macht sich auf die Suche → lange Reise und Prüfungen → Auffinden der Schwanjungfrau → Überwindung der letzten Hindernisse → Wiedervereinigung der Eheleute.</xs:documentation>
+     <xs:documentation>Mann begegnet übernatürlicher Schwanjungfrau - Liebe und Heirat - auferlegtes Verbot/Geheimnis - Verletzung des Verbots - Schwanjungfrau nimmt Tiergestalt an und fliegt davon - Trennung der Eheleute - Mann macht sich auf die Suche - lange Reise und Prüfungen - Auffinden der Schwanjungfrau - Überwindung der letzten Hindernisse - Wiedervereinigung der Eheleute.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a400*"/>
    <xs:enumeration value="a401 Prinzessin als Hirschkuh">
     <xs:annotation>
-     <xs:documentation>Prinzessin wird verwünscht → Verwandlung in eine Hirschkuh → Leben im Wald → Begegnung mit Jäger/Königssohn → Aufnahme oder Rettung der Hirschkuh → Entdeckung ihrer wahren Identität → Aufhebung des Fluches → Rückverwandlung in eine Prinzessin → Vereinigung mit dem Helden → Heirat/Belohnung → Bestrafung oder Entmachtung des Urhebers des Fluches.</xs:documentation>
+     <xs:documentation>Prinzessin wird verwünscht - Verwandlung in eine Hirschkuh - Leben im Wald - Begegnung mit Jäger/Königssohn - Aufnahme oder Rettung der Hirschkuh - Entdeckung ihrer wahren Identität - Aufhebung des Fluches - Rückverwandlung in eine Prinzessin - Vereinigung mit dem Helden - Heirat/Belohnung - Bestrafung oder Entmachtung des Urhebers des Fluches.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a401"/>
    <xs:enumeration value="a401A* Die Soldaten im verwunschenen Schloß">
     <xs:annotation>
-     <xs:documentation>Soldaten gelangen in ein verwunschenes Schloss → Begegnung mit übernatürlichen Wesen und Erscheinungen → Entdeckung des Fluches/Geheimnisses → Versuch, das Geheimnis zu lösen oder eine gefangene Person zu befreien → übernatürliche Gefahren und Prüfungen → Aufdeckung des Zaubers → Brechen des Fluches → Erlösung des Schlosses → Rückkehr der Soldaten.</xs:documentation>
+     <xs:documentation>Soldaten gelangen in ein verwunschenes Schloss - Begegnung mit übernatürlichen Wesen und Erscheinungen - Entdeckung des Fluches/Geheimnisses - Versuch, das Geheimnis zu lösen oder eine gefangene Person zu befreien - übernatürliche Gefahren und Prüfungen - Aufdeckung des Zaubers - Brechen des Fluches - Erlösung des Schlosses - Rückkehr der Soldaten.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a401A*"/>
@@ -828,13 +827,13 @@
     <xs:annotation>
      <xs:documentation>
       <xs:annotation>
-       <xs:documentation>Zwei gegensätzliche Bräute → gute und unschuldige Braut gegenüber böser/neidischer Braut → Verdrängung oder Verwandlung der guten Braut → böse Braut nimmt ihren Platz ein → Mann wird getäuscht → Aufdeckung der Täuschung → Wiederherstellung der guten Braut → Bestrafung der falschen Braut → Vereinigung/Heirat mit der guten Braut → Wiederherstellung der gerechten Ordnung.</xs:documentation>
+       <xs:documentation>Zwei gegensätzliche Bräute - gute und unschuldige Braut gegenüber böser/neidischer Braut - Verdrängung oder Verwandlung der guten Braut - böse Braut nimmt ihren Platz ein - Mann wird getäuscht - Aufdeckung der Täuschung - Wiederherstellung der guten Braut - Bestrafung der falschen Braut - Vereinigung/Heirat mit der guten Braut - Wiederherstellung der gerechten Ordnung.</xs:documentation>
       </xs:annotation>
      </xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a403"/>
-   <xs:enumeration value="a403C Platzhalter">
+   <xs:enumeration value="a403C The Witch Secretly Substitutes Her own Daughter / The Substituted Bride">
     <xs:annotation>
      <xs:documentation/>
     </xs:annotation>
@@ -852,50 +851,50 @@
    <xs:enumeration value="a407"/>
    <xs:enumeration value="a408 Die drei Orangen">
     <xs:annotation>
-     <xs:documentation>Held erlangt drei magische Orangen → Öffnen der ersten Orange → Erscheinen einer Frau → fehlende Lebensbedingung → Tod/Verschwinden → Öffnen der zweiten Orange → Wiederholung → Öffnen der dritten Orange → Erscheinen der dritten Frau → Rettung durch Erfüllung der notwendigen Bedingung → Liebe/Verlobung mit dem Helden → neidische Rivalin versucht, die Braut zu verdrängen → Täuschung wird aufgedeckt → Rettung der wahren Braut → Bestrafung der Rivalin → Vereinigung/Heirat.</xs:documentation>
+     <xs:documentation>Held erlangt drei magische Orangen - Öffnen der ersten Orange - Erscheinen einer Frau - fehlende Lebensbedingung - Tod/Verschwinden - Öffnen der zweiten Orange - Wiederholung - Öffnen der dritten Orange - Erscheinen der dritten Frau - Rettung durch Erfüllung der notwendigen Bedingung - Liebe/Verlobung mit dem Helden - neidische Rivalin versucht, die Braut zu verdrängen - Täuschung wird aufgedeckt - Rettung der wahren Braut - Bestrafung der Rivalin - Vereinigung/Heirat.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a408"/>
    <xs:enumeration value="a409 Wolfsmädchen"/>
    <xs:enumeration value="a409"/>
-   <xs:enumeration value="a409A Platzhalter"/>
+   <xs:enumeration value="a409A The Girl as Goat (Jackdaw)"/>
    <xs:enumeration value="a409A"/>
    <xs:enumeration value="a410 Schlafende Schönheit"/>
    <xs:enumeration value="a410"/>
-   <xs:enumeration value="a410* Platzhalter"/>
+   <xs:enumeration value="a410* The Petrified Kingdom"/>
    <xs:enumeration value="a410*"/>
    <xs:enumeration value="a412"/>
    <xs:enumeration value="a412 The Maiden (Youth) with a Separable Soul in a Necklace">
     <xs:annotation>
-     <xs:documentation>Jungfrau/Jüngling besitzt abtrennbare Seele → Seele wird außerhalb des Körpers in einem Halsband oder anderen Gegenstand verborgen → außergewöhnliche Unverwundbarkeit → Gegner versucht, das Geheimnis zu erfahren → Versteck der Seele wird entdeckt → Gegenstand mit der Seele wird zerstört/erobert → Held verliert seine Unverwundbarkeit → Tod oder Rettung des Helden → Besiegung des Gegners.</xs:documentation>
+     <xs:documentation>Jungfrau/Jüngling besitzt abtrennbare Seele - Seele wird außerhalb des Körpers in einem Halsband oder anderen Gegenstand verborgen - außergewöhnliche Unverwundbarkeit - Gegner versucht, das Geheimnis zu erfahren - Versteck der Seele wird entdeckt - Gegenstand mit der Seele wird zerstört/erobert - Held verliert seine Unverwundbarkeit - Tod oder Rettung des Helden - Besiegung des Gegners.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
 
    <xs:enumeration value="a425 Amor und Psyche">
     <xs:annotation>
-     <xs:documentation>Mädchen heiratet geheimnisvollen übernatürlichen Ehemann → Verbot, seine Gestalt zu sehen → Neugier/Einfluss von außen → Brechen des Verbots → Entdeckung der wahren Gestalt → Verlust des Ehemannes → Suche nach dem Geliebten → auferlegte schwere Prüfungen → Hilfe übernatürlicher Wesen → erfolgreiche Bewältigung der Aufgaben → Aufhebung der Trennung → Wiedervereinigung der Liebenden → dauerhafte Ehe/Glück.</xs:documentation>
+     <xs:documentation>Mädchen heiratet geheimnisvollen übernatürlichen Ehemann - Verbot, seine Gestalt zu sehen - Neugier/Einfluss von außen - Brechen des Verbots - Entdeckung der wahren Gestalt - Verlust des Ehemannes - Suche nach dem Geliebten - auferlegte schwere Prüfungen - Hilfe übernatürlicher Wesen - erfolgreiche Bewältigung der Aufgaben - Aufhebung der Trennung - Wiedervereinigung der Liebenden - dauerhafte Ehe/Glück.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a425"/>
    <xs:enumeration value="a425A Das Ungeheuer (Tier) als Bräutigam">
     <xs:annotation>
-     <xs:documentation>Mädchen wird einem Ungeheuer/Tier als Braut versprochen → Heirat mit dem geheimnisvollen Bräutigam → zunächst Angst/Abscheu → gute Behandlung und wachsende Zuneigung → Verbot, seine wahre Gestalt zu sehen → Bruch des Verbots → Entdeckung des verwunschenen Mannes/Prinzen → Trennung → Reue und Suche der Frau → schwierige Prüfungen → Erlösung des Bräutigams → Rückverwandlung in menschliche Gestalt → Wiedervereinigung und glückliche Ehe.</xs:documentation>
+     <xs:documentation>Mädchen wird einem Ungeheuer/Tier als Braut versprochen - Heirat mit dem geheimnisvollen Bräutigam - zunächst Angst/Abscheu - gute Behandlung und wachsende Zuneigung - Verbot, seine wahre Gestalt zu sehen - Bruch des Verbots - Entdeckung des verwunschenen Mannes/Prinzen - Trennung - Reue und Suche der Frau - schwierige Prüfungen - Erlösung des Bräutigams - Rückverwandlung in menschliche Gestalt - Wiedervereinigung und glückliche Ehe.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a425A"/>
    <xs:enumeration value="a425B Der Sohn der Hexe">
     <xs:annotation>
-     <xs:documentation>Mädchen gerät in die Gewalt einer Hexe → Hexe bestimmt ihren Sohn zum Ehemann → Heirat mit dem Sohn der Hexe → Sohn erweist sich als Helfer der Frau → Hexe versucht, die Frau zu töten oder festzuhalten → gemeinsame Flucht-/Befreiungslist → Überwindung der Hindernisse → Besiegung/Entmachtung der Hexe → Erlösung des Sohnes → Vereinigung des Paares → neues gemeinsames Leben.</xs:documentation>
+     <xs:documentation>Mädchen gerät in die Gewalt einer Hexe - Hexe bestimmt ihren Sohn zum Ehemann - Heirat mit dem Sohn der Hexe - Sohn erweist sich als Helfer der Frau - Hexe versucht, die Frau zu töten oder festzuhalten - gemeinsame Flucht-/Befreiungslist - Überwindung der Hindernisse - Besiegung/Entmachtung der Hexe - Erlösung des Sohnes - Vereinigung des Paares - neues gemeinsames Leben.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a425B"/>
-   <xs:enumeration value="a425C Platzhalter"/>
+   <xs:enumeration value="a425C Amor und Psyche"/>
    <xs:enumeration value="a425C"/>
-   <xs:enumeration value="a425D Platzhalter"/>
+   <xs:enumeration value="a425D Amor und Psyche"/>
    <xs:enumeration value="a425D"/>
    <xs:enumeration value="a425E The Enchanted Husband Sings Lullaby">
     <xs:annotation>
-     <xs:documentation>Frau heiratet verwunschenen Ehemann → gemeinsames Leben und Geburt eines Kindes → Ehemann singt dem Kind ein geheimnisvolles Wiegenlied → Lied enthält Hinweise auf seine wahre Identität/Verzauberung → Frau erkennt das Geheimnis → Erkenntnis der Bedingung zur Erlösung → erforderliche Handlung → Brechen des Zaubers → Rückverwandlung/Erlösung des Ehemannes → Wiedervereinigung der Familie.</xs:documentation>
+     <xs:documentation>Frau heiratet verwunschenen Ehemann - gemeinsames Leben und Geburt eines Kindes - Ehemann singt dem Kind ein geheimnisvolles Wiegenlied - Lied enthält Hinweise auf seine wahre Identität/Verzauberung - Frau erkennt das Geheimnis - Erkenntnis der Bedingung zur Erlösung - erforderliche Handlung - Brechen des Zaubers - Rückverwandlung/Erlösung des Ehemannes - Wiedervereinigung der Familie.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a425E"/>
@@ -903,7 +902,7 @@
    <xs:enumeration value="a*425O"/>
    <xs:enumeration value="a426 Mädchen und Bär">
     <xs:annotation>
-     <xs:documentation>Mädchen gerät in die Gewalt eines Bären → Aufenthalt beim Bären → Bär entwickelt Zuneigung zum Mädchen → Mädchen entdeckt den verwunschenen Menschen hinter der Tiergestalt → Treue/Liebe oder besondere Handlung → Brechen des Zaubers → Rückverwandlung des Bären in einen Mann/Prinzen → Erlösung → Vereinigung/Heirat mit dem Mädchen.</xs:documentation>
+     <xs:documentation>Mädchen gerät in die Gewalt eines Bären - Aufenthalt beim Bären - Bär entwickelt Zuneigung zum Mädchen - Mädchen entdeckt den verwunschenen Menschen hinter der Tiergestalt - Treue/Liebe oder besondere Handlung - Brechen des Zaubers - Rückverwandlung des Bären in einen Mann/Prinzen - Erlösung - Vereinigung/Heirat mit dem Mädchen.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a426"/>
@@ -911,37 +910,37 @@
    <xs:enumeration value="a428"/>
    <xs:enumeration value="a430 Asinarius">
     <xs:annotation>
-     <xs:documentation>Kinderloses Königspaar → Geburt eines Sohnes mit Eselskopf/Eselsgestalt → Heranwachsen des ungewöhnlichen Prinzen → außergewöhnliche Klugheit und Begabung → Liebe zu einer Prinzessin → Heirat → Scham oder Ablehnung der Prinzessin wegen seines Aussehens → Ablegen der Eselshaut in der Hochzeitsnacht → Enthüllung der menschlichen und schönen Gestalt → Anerkennung durch die Prinzessin → Aufhebung des Zaubers → glückliche Ehe.</xs:documentation>
+     <xs:documentation>Kinderloses Königspaar - Geburt eines Sohnes mit Eselskopf/Eselsgestalt - Heranwachsen des ungewöhnlichen Prinzen - außergewöhnliche Klugheit und Begabung - Liebe zu einer Prinzessin - Heirat - Scham oder Ablehnung der Prinzessin wegen seines Aussehens - Ablegen der Eselshaut in der Hochzeitsnacht - Enthüllung der menschlichen und schönen Gestalt - Anerkennung durch die Prinzessin - Aufhebung des Zaubers - glückliche Ehe.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a430"/>
    <xs:enumeration value="a431 Haus im Walde">
     <xs:annotation>
-     <xs:documentation>Junges Mädchen gelangt in ein abgelegenes Haus im Wald → Aufnahme durch geheimnisvolle Alte/übernatürliches Wesen → auferlegte Regeln und Aufgaben → Entdeckung des gefährlichen Geheimnisses → Gehorsam, Klugheit und Hilfsbereitschaft → Gewinn eines übernatürlichen Helfers → Überwindung der Gefahren → Flucht/Entkommen aus dem Haus → Belohnung der Heldin → Bestrafung der bösen Bewohnerin.</xs:documentation>
+     <xs:documentation>Junges Mädchen gelangt in ein abgelegenes Haus im Wald - Aufnahme durch geheimnisvolle Alte/übernatürliches Wesen - auferlegte Regeln und Aufgaben - Entdeckung des gefährlichen Geheimnisses - Gehorsam, Klugheit und Hilfsbereitschaft - Gewinn eines übernatürlichen Helfers - Überwindung der Gefahren - Flucht/Entkommen aus dem Haus - Belohnung der Heldin - Bestrafung der bösen Bewohnerin.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a431"/>
    <xs:enumeration value="a432 Prinz als Vogel">
     <xs:annotation>
-     <xs:documentation>Prinz wird durch Zauber in einen Vogel verwandelt → zeitweilige Rückkehr zur menschlichen Gestalt → Begegnung mit einer jungen Frau → Liebe und Heirat → Geheimnis/Verbot zum Schutz der menschlichen Gestalt → Bruch des Verbots → Prinz fliegt davon → Trennung der Eheleute → Frau macht sich auf die Suche → lange Reise und Prüfungen → Auffinden des verwandelten Prinzen → Brechen des Zaubers → Rückverwandlung → Wiedervereinigung und glückliche Ehe.</xs:documentation>
+     <xs:documentation>Prinz wird durch Zauber in einen Vogel verwandelt - zeitweilige Rückkehr zur menschlichen Gestalt - Begegnung mit einer jungen Frau - Liebe und Heirat - Geheimnis/Verbot zum Schutz der menschlichen Gestalt - Bruch des Verbots - Prinz fliegt davon - Trennung der Eheleute - Frau macht sich auf die Suche - lange Reise und Prüfungen - Auffinden des verwandelten Prinzen - Brechen des Zaubers - Rückverwandlung - Wiedervereinigung und glückliche Ehe.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a432"/>
    <xs:enumeration value="a433 Übernatürlicher Ehemann">
     <xs:annotation>
-     <xs:documentation>Junge Frau begegnet geheimnisvollem Mann → Heirat mit einem übernatürlichen Ehemann → auferlegtes Verbot/Geheimnis → Verletzung des Verbots → Ehemann verschwindet oder verwandelt sich → Trennung → Frau macht sich auf die Suche → Hilfe durch übernatürliche Wesen/Helfer → Reise und Prüfungen → Auffinden des Ehemannes → Aufhebung des Zaubers → Wiedervereinigung → glückliche Ehe.</xs:documentation>
+     <xs:documentation>Junge Frau begegnet geheimnisvollem Mann - Heirat mit einem übernatürlichen Ehemann - auferlegtes Verbot/Geheimnis - Verletzung des Verbots - Ehemann verschwindet oder verwandelt sich - Trennung - Frau macht sich auf die Suche - Hilfe durch übernatürliche Wesen/Helfer - Reise und Prüfungen - Auffinden des Ehemannes - Aufhebung des Zaubers - Wiedervereinigung - glückliche Ehe.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a433"/>
    <xs:enumeration value="a433B König Lindwurm">
     <xs:annotation>
-     <xs:documentation>Königin gebiert einen Sohn in Lindwurm-/Drachengestalt → Heranwachsen des verwunschenen Wesens → Verlangen nach einer Braut → frühere Bräute werden verschlungen → kluge junge Frau wird als Braut bestimmt → Vorbereitung auf die Hochzeitsnacht → mehrere Kleider/Häute → Lindwurm legt Schicht für Schicht seine Haut ab → Brechen des Zaubers → Rückverwandlung in einen schönen Mann/König → Heirat mit der jungen Frau → Erlösung.</xs:documentation>
+     <xs:documentation>Königin gebiert einen Sohn in Lindwurm-/Drachengestalt - Heranwachsen des verwunschenen Wesens - Verlangen nach einer Braut - frühere Bräute werden verschlungen - kluge junge Frau wird als Braut bestimmt - Vorbereitung auf die Hochzeitsnacht - mehrere Kleider/Häute - Lindwurm legt Schicht für Schicht seine Haut ab - Brechen des Zaubers - Rückverwandlung in einen schönen Mann/König - Heirat mit der jungen Frau - Erlösung.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a433B"/>
    <xs:enumeration value="a434 Der gestohlene Spiegel">
     <xs:annotation>
-     <xs:documentation>Besitz eines magischen Spiegels → Diebstahl/Entwendung des Spiegels → Nutzung seiner übernatürlichen Fähigkeit zum Sehen/Erkennen → Entstehung einer gefährlichen oder verwirrenden Situation → Suche nach dem gestohlenen Spiegel → Hindernisse und Täuschungen → Wiederauffinden des Spiegels → Aufdeckung der Wahrheit → Rückgabe des magischen Gegenstands → Wiederherstellung der Ordnung.</xs:documentation>
+     <xs:documentation>Besitz eines magischen Spiegels - Diebstahl/Entwendung des Spiegels - Nutzung seiner übernatürlichen Fähigkeit zum Sehen/Erkennen - Entstehung einer gefährlichen oder verwirrenden Situation - Suche nach dem gestohlenen Spiegel - Hindernisse und Täuschungen - Wiederauffinden des Spiegels - Aufdeckung der Wahrheit - Rückgabe des magischen Gegenstands - Wiederherstellung der Ordnung.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a434"/>
@@ -949,41 +948,41 @@
    <xs:enumeration value="a434*"/>
    <xs:enumeration value="a440 Froschkönig">
     <xs:annotation>
-     <xs:documentation>Prinzessin verliert wertvollen Gegenstand → Frosch holt ihn aus dem Brunnen → Frosch fordert Gegenleistung/Versprechen → Prinzessin verspricht seine Gesellschaft → Rückkehr zum Schloss → Prinzessin versucht, ihr Versprechen nicht einzuhalten → Frosch folgt ihr → Beharren auf Einlösung des Versprechens → Brechen der Verwünschung → Frosch verwandelt sich in einen Prinzen → Anerkennung und Heirat → glückliche Vereinigung.</xs:documentation>
+     <xs:documentation>Prinzessin verliert wertvollen Gegenstand - Frosch holt ihn aus dem Brunnen - Frosch fordert Gegenleistung/Versprechen - Prinzessin verspricht seine Gesellschaft - Rückkehr zum Schloss - Prinzessin versucht, ihr Versprechen nicht einzuhalten - Frosch folgt ihr - Beharren auf Einlösung des Versprechens - Brechen der Verwünschung - Frosch verwandelt sich in einen Prinzen - Anerkennung und Heirat - glückliche Vereinigung.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a440"/>
    <xs:enumeration value="a441 Hans mein Igel">
     <xs:annotation>
-     <xs:documentation>Kinderloses Ehepaar → Geburt eines igelgestaltigen Sohnes → Zurückweisung durch den Vater → Hans mein Igel verlässt das Elternhaus → Leben im Wald und Entwicklung besonderer Fähigkeiten → Hilfe für einen König → versprochene Heirat mit der Königstochter → Widerstand/Entsetzen der Prinzessin → Ablegen der Igelhaut → Verwandlung in einen schönen Mann → Erlösung → Heirat mit der Königstochter.</xs:documentation>
+     <xs:documentation>Kinderloses Ehepaar - Geburt eines igelgestaltigen Sohnes - Zurückweisung durch den Vater - Hans mein Igel verlässt das Elternhaus - Leben im Wald und Entwicklung besonderer Fähigkeiten - Hilfe für einen König - versprochene Heirat mit der Königstochter - Widerstand/Entsetzen der Prinzessin - Ablegen der Igelhaut - Verwandlung in einen schönen Mann - Erlösung - Heirat mit der Königstochter.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a441"/>
    <xs:enumeration value="a442 Die Alte im Walde">
     <xs:annotation>
-     <xs:documentation>Mädchen/Junge Frau gerät in Not → Aufnahme bei einer alten Frau im Wald → auferlegte Aufgaben und Regeln → fleißige und gehorsame Erfüllung → Belohnung mit wertvollen Gaben → zweite Person versucht, dieselbe Belohnung zu erhalten → Faulheit/Ungehorsam → Nichterfüllung der Aufgaben → Bestrafung → Gegenüberstellung von Fleiß und Undankbarkeit.</xs:documentation>
+     <xs:documentation>Mädchen/Junge Frau gerät in Not - Aufnahme bei einer alten Frau im Wald - auferlegte Aufgaben und Regeln - fleißige und gehorsame Erfüllung - Belohnung mit wertvollen Gaben - zweite Person versucht, dieselbe Belohnung zu erhalten - Faulheit/Ungehorsam - Nichterfüllung der Aufgaben - Bestrafung - Gegenüberstellung von Fleiß und Undankbarkeit.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a442"/>
    <xs:enumeration value="a449 Sidi Numan">
     <xs:annotation>
-     <xs:documentation>Ein erjagtes Tier erwacht wieder zum Leben und sagt dem überraschten Jäger, dass er noch Unglaublicheres von einem anderen Jäger hören könne. Die Geschichte lautet, dass eine treulose Frau ihren Mann, der ihr und ihrem Liebhaber heimlich folgt, in verschiedene Tiere verwandelt. Endlich findet der Mann eine Zauberrute, wird Mensch und verwandelt die Frau und ihren Liebhaber in Esel. || Sidi Numan heiratet eine geheimnisvolle Frau → Beobachtung ihres nächtlichen Treibens auf dem Friedhof → Entdeckung, dass sie Leichen verzehrt → Entsetzen und Verfolgung der Frau → Bestrafung durch Verwandlung Sidi Numans in einen Hund → Umherstreifen in Tiergestalt → Begegnung mit einem magisch Kundigen → Erlangung eines Gegenmittels/Zaubers → Rückverwandlung in einen Menschen → Bestrafung/Verschwinden der unheimlichen Ehefrau → Wiederherstellung von Sidi Numans menschlichem Leben.</xs:documentation>
+     <xs:documentation>Ein erjagtes Tier erwacht wieder zum Leben und sagt dem überraschten Jäger, dass er noch Unglaublicheres von einem anderen Jäger hören könne. Die Geschichte lautet, dass eine treulose Frau ihren Mann, der ihr und ihrem Liebhaber heimlich folgt, in verschiedene Tiere verwandelt. Endlich findet der Mann eine Zauberrute, wird Mensch und verwandelt die Frau und ihren Liebhaber in Esel. || Sidi Numan heiratet eine geheimnisvolle Frau - Beobachtung ihres nächtlichen Treibens auf dem Friedhof - Entdeckung, dass sie Leichen verzehrt - Entsetzen und Verfolgung der Frau - Bestrafung durch Verwandlung Sidi Numans in einen Hund - Umherstreifen in Tiergestalt - Begegnung mit einem magisch Kundigen - Erlangung eines Gegenmittels/Zaubers - Rückverwandlung in einen Menschen - Bestrafung/Verschwinden der unheimlichen Ehefrau - Wiederherstellung von Sidi Numans menschlichem Leben.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a449"/>
    <xs:enumeration value="a450 Brüderchen und Schwesterchen">
     <xs:annotation>
-     <xs:documentation>Bruder und Schwester fliehen vor böser Stiefmutter → Wanderung durch den Wald → Bruder trinkt aus einem verzauberten Brunnen → Verwandlung in ein Reh → gemeinsames Leben im Wald → König entdeckt die Schwester → Aufnahme am Hof und Heirat → Reh bleibt bei der Schwester → Stiefmutter erfährt vom glücklichen Leben → Versuch, Schwester und Reh zu beseitigen → Aufdeckung der Intrige → Bestrafung der Stiefmutter → Aufhebung des Zaubers → Rückverwandlung des Bruders → Wiedervereinigung der Geschwister.</xs:documentation>
+     <xs:documentation>Bruder und Schwester fliehen vor böser Stiefmutter - Wanderung durch den Wald - Bruder trinkt aus einem verzauberten Brunnen - Verwandlung in ein Reh - gemeinsames Leben im Wald - König entdeckt die Schwester - Aufnahme am Hof und Heirat - Reh bleibt bei der Schwester - Stiefmutter erfährt vom glücklichen Leben - Versuch, Schwester und Reh zu beseitigen - Aufdeckung der Intrige - Bestrafung der Stiefmutter - Aufhebung des Zaubers - Rückverwandlung des Bruders - Wiedervereinigung der Geschwister.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a450"/>
    <xs:enumeration value="a451 Mädchen sucht seine Brüder">
     <xs:annotation>
-     <xs:documentation>Mädchen wird von seinen Brüdern getrennt → böse Stiefmutter/Zauberer verwandelt die Brüder in Tiere oder Vögel → Brüder leben fern der Heimat → Mädchen macht sich auf die Suche → Auffinden der verwandelten Brüder → Bedingung zur Erlösung → langes Schweigen und Anfertigen von Kleidern für die Brüder → Bewältigung von Gefahren und Hindernissen → Vollendung der Aufgabe → Rückverwandlung der Brüder → Wiedervereinigung der Familie → Bestrafung der Urheberin des Zaubers.</xs:documentation>
+     <xs:documentation>Mädchen wird von seinen Brüdern getrennt - böse Stiefmutter/Zauberer verwandelt die Brüder in Tiere oder Vögel - Brüder leben fern der Heimat - Mädchen macht sich auf die Suche - Auffinden der verwandelten Brüder - Bedingung zur Erlösung - langes Schweigen und Anfertigen von Kleidern für die Brüder - Bewältigung von Gefahren und Hindernissen - Vollendung der Aufgabe - Rückverwandlung der Brüder - Wiedervereinigung der Familie - Bestrafung der Urheberin des Zaubers.</xs:documentation>
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a451"/>
-   <xs:enumeration value="a460 Platzhalter"/>
+   <xs:enumeration value="a460 Reise zu Gott"/>
    <xs:enumeration value="a460"/>
    <xs:enumeration value="a460A Reise zu Gott"/>
    <xs:enumeration value="a460A"/>
@@ -995,7 +994,7 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a465"/>
-   <xs:enumeration value="a465* Platzhalter">
+   <xs:enumeration value="a465* Mann wird wegen seiner schönen Frau verfolgt">
     <xs:annotation>
      <xs:documentation/>
     </xs:annotation>
@@ -1031,7 +1030,7 @@
    <xs:enumeration value="a*479"/>
    <xs:enumeration value="a480 Das gute und das schlechte Mädchen"/>
    <xs:enumeration value="a480"/>
-   <xs:enumeration value="a480A Platzhalter"/>
+   <xs:enumeration value="a480A Mädchen und Teufel im Badehaus"/>
    <xs:enumeration value="a480A"/>
    <xs:enumeration value="a500 Name des Unholds"/>
    <xs:enumeration value="a500"/>
@@ -1069,7 +1068,7 @@
    <xs:enumeration value="a511"/>
    <xs:enumeration value="a511A Platzhalter"/>
    <xs:enumeration value="a511A"/>
-   <xs:enumeration value="a513 Platzhalter"/>
+   <xs:enumeration value="a513 The Extraordinary Companions"/>
    <xs:enumeration value="a513"/>
    <xs:enumeration value="a513A Sechse kommen durch die Welt"/>
    <xs:enumeration value="a513A"/>
@@ -1107,7 +1106,7 @@
     </xs:annotation>
    </xs:enumeration>
    <xs:enumeration value="a530"/>
-   <xs:enumeration value="a530A Platzhalter">
+   <xs:enumeration value="a530A The Pig with the Golden Bristles">
     <xs:annotation>
      <xs:documentation/>
     </xs:annotation>
@@ -1189,7 +1188,7 @@
    <xs:enumeration value="a570A"/>
    <xs:enumeration value="a571 Klebezauber"/>
    <xs:enumeration value="a571"/>
-   <xs:enumeration value="a571B Platzhalter"/>
+   <xs:enumeration value="a571B Liebhaber bloßgestellt"/>
    <xs:enumeration value="a571B"/>
    <xs:enumeration value="a571C Die beißende Puppe"/>
    <xs:enumeration value="a571C"/>
@@ -1307,7 +1306,7 @@
    <xs:enumeration value="a673"/>
    <xs:enumeration value="a675 Der faule Junge"/>
    <xs:enumeration value="a675"/>
-   <xs:enumeration value="a677 Platzhalter"/>
+   <xs:enumeration value="a677 Der faule Ehemann"/>
    <xs:enumeration value="a677"/>
    <xs:enumeration value="a681 Relativität der Zeit"/>
    <xs:enumeration value="a681"/>
@@ -1321,7 +1320,7 @@
    <xs:enumeration value="a704"/>
    <xs:enumeration value="a705 Vom Fisch geboren"/>
    <xs:enumeration value="a705"/>
-   <xs:enumeration value="a705A Platzhalter"/>
+   <xs:enumeration value="a705A Vom Fisch geboren"/>
    <xs:enumeration value="a705A"/>
    <xs:enumeration value="a706 Mädchen ohne Hände">
     <xs:annotation>
@@ -1387,23 +1386,23 @@
    <xs:enumeration value="a745"/>
    <xs:enumeration value="a745A Der vorbestimmte Schatz"/>
    <xs:enumeration value="a745A"/>
-   <xs:enumeration value="a750 Platzhalter"/>
+   <xs:enumeration value="a750 Die drei Wünsche"/>
    <xs:enumeration value="a750"/>
    <xs:enumeration value="a750* Hospitality Blessed"/>
    <xs:enumeration value="a750*"/>
-   <xs:enumeration value="a750** Platzhalter"/>
+   <xs:enumeration value="a750** Die drei Wünsche"/>
    <xs:enumeration value="a750**"/>
    <xs:enumeration value="a750A Die drei Wünsche"/>
    <xs:enumeration value="a750A"/>
    <xs:enumeration value="a750B Gastfreundschaft wird belohnt"/>
    <xs:enumeration value="a750B"/>
-   <xs:enumeration value="a750C Platzhalter"/>
+   <xs:enumeration value="a750C Die drei Wünsche"/>
    <xs:enumeration value="a750C"/>
    <xs:enumeration value="a750D God and the Three Brothers"/>
    <xs:enumeration value="a750D"/>
    <xs:enumeration value="a751A Bäuerin als Specht"/>
    <xs:enumeration value="a751A"/>
-   <xs:enumeration value="a751C* Platzhalter"/>
+   <xs:enumeration value="a751C* Wealth Leads to Pride"/>
    <xs:enumeration value="a751C*"/>
    <xs:enumeration value="a751E* Mann im Mond"/>
    <xs:enumeration value="a751E*"/>
@@ -1473,7 +1472,7 @@
    <xs:enumeration value="a770"/>
    <xs:enumeration value="a772 Kreuzholzlegende"/>
    <xs:enumeration value="a772"/>
-   <xs:enumeration value="a773 Platzhalter"/>
+   <xs:enumeration value="a773 Contest of Creation between God and the Devil"/>
    <xs:enumeration value="a773"/>
    <xs:enumeration value="a774A Köpfe vertauscht"/>
    <xs:enumeration value="a774A"/>
@@ -1503,7 +1502,7 @@
    <xs:enumeration value="a779G*"/>
    <xs:enumeration value="a779H* Sterntaler"/>
    <xs:enumeration value="a779H*"/>
-   <xs:enumeration value="a782 Platzhalter"/>
+   <xs:enumeration value="a782 Midas and Donkey's Ears"/>
    <xs:enumeration value="a782"/>
    <xs:enumeration value="a780 Der singende Knochen"/>
    <xs:enumeration value="a780"/>
@@ -1603,7 +1602,7 @@
    <xs:enumeration value="a851"/>
    <xs:enumeration value="a852 Redekampf mit der Prinzessin"/>
    <xs:enumeration value="a852"/>
-   <xs:enumeration value="a853 Platzhalter"/>
+   <xs:enumeration value="a853 Redekampf mit der Prinzessin"/>
    <xs:enumeration value="a853"/>
    <xs:enumeration value="a854 Der goldene Bock"/>
    <xs:enumeration value="a854"/>
@@ -1625,7 +1624,7 @@
    <xs:enumeration value="a870"/>
    <xs:enumeration value="a870A Gänsemagd (Nachbarstochter als Freierin"/>
    <xs:enumeration value="a870A"/>
-   <xs:enumeration value="a872* Platzhalter"/>
+   <xs:enumeration value="a872* Brother and Sister"/>
    <xs:enumeration value="a872*"/>
    <xs:enumeration value="a873 König entdeckt seinen unbekannten Sohn"/>
    <xs:enumeration value="a873"/>
@@ -1635,13 +1634,13 @@
    <xs:enumeration value="a874*"/>
    <xs:enumeration value="a875 Die kluge Bauertochter"/>
    <xs:enumeration value="a875"/>
-   <xs:enumeration value="a875B Platzhalter"/>
+   <xs:enumeration value="a875B The Clever Girl and the King"/>
    <xs:enumeration value="a875B"/>
    <xs:enumeration value="a875* Weiber von Weinsberg"/>
    <xs:enumeration value="a875*"/>
    <xs:enumeration value="a875A Rätselhafte Antwort eines Mädchens verrät einen Diebstahl"/>
    <xs:enumeration value="a875A"/>
-   <xs:enumeration value="a875D Platzhalter"/>
+   <xs:enumeration value="a875D The Clever Young Woman at the End of the Journey"/>
    <xs:enumeration value="a875D"/>
    <xs:enumeration value="a875E The Unjust Decision: The Oil Press Given Birth to a Foal"/>
    <xs:enumeration value="a875E"/>
@@ -1661,7 +1660,7 @@
    <xs:enumeration value="a881A"/>
    <xs:enumeration value="a882 Die Wette auf die Treue der Ehefrau"/>
    <xs:enumeration value="a882"/>
-   <xs:enumeration value="a882A Platzhalter"/>
+   <xs:enumeration value="a882A Suitors at the Spinning Wheel"/>
    <xs:enumeration value="a882A"/>
    <xs:enumeration value="a883 Platzhalter"/>
    <xs:enumeration value="a883"/>
@@ -1703,7 +1702,7 @@
    <xs:enumeration value="a893"/>
    <xs:enumeration value="a894 Geduldstein"/>
    <xs:enumeration value="a894"/>
-   <xs:enumeration value="a897 Platzhalter"/>
+   <xs:enumeration value="a897 The Orphan Girl and Her Cruel Sisters-in-Law"/>
    <xs:enumeration value="a897"/>
    <xs:enumeration value="a898 Sonnentochter"/>
    <xs:enumeration value="a898"/>
@@ -1751,13 +1750,13 @@
    <xs:enumeration value="a915"/>
    <xs:enumeration value="a920 Sohn des Königs und Sohn des Schmieds"/>
    <xs:enumeration value="a920"/>
-   <xs:enumeration value="a920A Platzhalter"/>
+   <xs:enumeration value="a920A Prozeß um die gekochten Eier"/>
    <xs:enumeration value="a920A"/>
    <xs:enumeration value="a920B Vogelwahl der Königssöhne"/>
    <xs:enumeration value="a920B"/>
    <xs:enumeration value="a920C Schuß auf den toten König"/>
    <xs:enumeration value="a920C"/>
-   <xs:enumeration value="a920C* Platzhalter"/>
+   <xs:enumeration value="a920C* The Choice of a Wife"/>
    <xs:enumeration value="a920C*"/>
    <xs:enumeration value="a920E Die drei Ringe"/>
    <xs:enumeration value="a920E"/>
@@ -1773,7 +1772,7 @@
    <xs:enumeration value="a921B*"/>
    <xs:enumeration value="a921D Im Bett sterben"/>
    <xs:enumeration value="a921D"/>
-   <xs:enumeration value="a921D* Platzhalter"/>
+   <xs:enumeration value="a921D* Im Bett sterben"/>
    <xs:enumeration value="a921D*"/>
    <xs:enumeration value="a921F* Plucking Geese"/>
    <xs:enumeration value="a921F*"/>
@@ -1785,7 +1784,7 @@
    <xs:enumeration value="a922B"/>
    <xs:enumeration value="a923 Lieb wie das Salz"/>
    <xs:enumeration value="a923"/>
-   <xs:enumeration value="a923B Platzhalter"/>
+   <xs:enumeration value="a923B The Princess Who Was Responsible for Her Own Fortune"/>
    <xs:enumeration value="a923B"/>
    <xs:enumeration value="a924 Zeichendisput"/>
    <xs:enumeration value="a924"/>
@@ -1797,7 +1796,7 @@
    <xs:enumeration value="a926"/>
    <xs:enumeration value="a926A Salomonische Urteile"/>
    <xs:enumeration value="a926A"/>
-   <xs:enumeration value="a926A* Platzhalter"/>
+   <xs:enumeration value="a926A* Salomonische Urteile"/>
    <xs:enumeration value="a926A*"/>
    <xs:enumeration value="a926C Salomonische Urteile"/>
    <xs:enumeration value="a926C"/>
@@ -1842,7 +1841,7 @@
    <xs:enumeration value="a933"/>
    <xs:enumeration value="a934 Todesprophezeiungen"/>
    <xs:enumeration value="a934"/>
-   <xs:enumeration value="a934D Platzhalter"/>
+   <xs:enumeration value="a934D Outwitting Fate"/>
    <xs:enumeration value="a934D"/>
    <xs:enumeration value="a934H Todeszeit wissen"/>
    <xs:enumeration value="a934H"/>
@@ -1852,7 +1851,7 @@
    <xs:enumeration value="a936*"/>
    <xs:enumeration value="a938 Placidas"/>
    <xs:enumeration value="a938"/>
-   <xs:enumeration value="a938B Platzhalter"/>
+   <xs:enumeration value="a938B Besser in der Jugend"/>
    <xs:enumeration value="a938B"/>
    <xs:enumeration value="a939A Mordeltern"/>
    <xs:enumeration value="a939A"/>
@@ -1862,7 +1861,7 @@
    <xs:enumeration value="a944"/>
    <xs:enumeration value="a945 Glück und Verstand"/>
    <xs:enumeration value="a945"/>
-   <xs:enumeration value="a945A Platzhalter"/>
+   <xs:enumeration value="a945A Money and Fortune"/>
    <xs:enumeration value="a945A"/>
    <xs:enumeration value="a945A* Der arme Seilmacher"/>
    <xs:enumeration value="a945A*"/>
@@ -1924,7 +1923,7 @@
    <xs:enumeration value="a984"/>
    <xs:enumeration value="a985 Bruder eher als Gatten oder Sohn gerettet"/>
    <xs:enumeration value="a985"/>
-   <xs:enumeration value="a985* Platzhalter"/>
+   <xs:enumeration value="a985* The Suckled Prisoner"/>
    <xs:enumeration value="a985*"/>
    <xs:enumeration value="a985** Maß für Maß"/>
    <xs:enumeration value="a985**"/>
@@ -2012,9 +2011,9 @@
    <xs:enumeration value="a1131"/>
    <xs:enumeration value="a1135 Polyphem"/>
    <xs:enumeration value="a1135"/>
-   <xs:enumeration value="a1137 Platzhalter"/>
+   <xs:enumeration value="a1137 Polyphem"/>
    <xs:enumeration value="a1137"/>
-   <xs:enumeration value="a1143 Platzhalter"/>
+   <xs:enumeration value="a1143 Ogre Otherwise Injured"/>
    <xs:enumeration value="a1143"/>
    <xs:enumeration value="a1153 Lohn: Soviel er tragen kann"/>
    <xs:enumeration value="a1153"/>
@@ -2054,7 +2053,7 @@
    <xs:enumeration value="a1175"/>
    <xs:enumeration value="a1176 Einen Furz fangen"/>
    <xs:enumeration value="a1176"/>
-   <xs:enumeration value="a1178 Platzhalter"/>
+   <xs:enumeration value="a1178 Unlösbare Aufgaben"/>
    <xs:enumeration value="a1178"/>
    <xs:enumeration value="a1180 Wasser in einem Sieb herbeischaffen"/>
    <xs:enumeration value="a1180"/>
@@ -2201,9 +2200,9 @@
    <xs:enumeration value="a1333"/>
    <xs:enumeration value="a1334 Der lokale Mond"/>
    <xs:enumeration value="a1334"/>
-   <xs:enumeration value="a1335 Platzhalter"/>
+   <xs:enumeration value="a1335 Unlösbare J Aufgaben"/>
    <xs:enumeration value="a1335"/>
-   <xs:enumeration value="a1335A Platzhalter"/>
+   <xs:enumeration value="a1335A Unlösbare J Aufgaben"/>
    <xs:enumeration value="a1335A"/>
    <xs:enumeration value="a1337C Die lange Nacht"/>
    <xs:enumeration value="a1337C"/>
@@ -2247,7 +2246,7 @@
    <xs:enumeration value="a1358A"/>
    <xs:enumeration value="a1358C Ehebruch belauscht"/>
    <xs:enumeration value="a1358C"/>
-   <xs:enumeration value="a1359 Platzhalter"/>
+   <xs:enumeration value="a1359 Ehebruchschwänke und -witze"/>
    <xs:enumeration value="a1359"/>
    <xs:enumeration value="a1360C Der alte H."/>
    <xs:enumeration value="a1360C"/>
@@ -2261,7 +2260,7 @@
    <xs:enumeration value="a1363"/>
    <xs:enumeration value="a1364 Blutsbruders Frau"/>
    <xs:enumeration value="a1364"/>
-   <xs:enumeration value="a1365 Platzhalter"/>
+   <xs:enumeration value="a1365 Die widerspenstige Ehefrau"/>
    <xs:enumeration value="a1365"/>
    <xs:enumeration value="a1365A-C Die widerspenstige Ehefrau"/>
    <xs:enumeration value="a1365A-C"/>
@@ -2269,9 +2268,9 @@
    <xs:enumeration value="a1365D"/>
    <xs:enumeration value="a1369 Baum der Frauen"/>
    <xs:enumeration value="a1369"/>
-   <xs:enumeration value="a1370A Platzhalter"/>
+   <xs:enumeration value="a1370A Die faule J Frau wird kuriert"/>
    <xs:enumeration value="a1370A"/>
-   <xs:enumeration value="a1370A* Platzhalter"/>
+   <xs:enumeration value="a1370A* Wie das  Essen, so die Arbeit"/>
    <xs:enumeration value="a1370A*"/>
    <xs:enumeration value="a1372 Ohrfeige als Heilmittel"/>
    <xs:enumeration value="a1372"/>
@@ -2777,7 +2776,7 @@
    <xs:enumeration value="a1960M"/>
    <xs:enumeration value="a1965 Die schadhaften Gesellen"/>
    <xs:enumeration value="a1965"/>
-   <xs:enumeration value="a2030 Platzhalter"/>
+   <xs:enumeration value="a2030 Die alte J Frau und das Schwein"/>
    <xs:enumeration value="a2030"/>
    <xs:enumeration value="a2031 Stärkste Dinge"/>
    <xs:enumeration value="a2031"/>
@@ -2785,11 +2784,11 @@
    <xs:enumeration value="a2015"/>
    <xs:enumeration value="a2031C The Mightiest Being as Husbend for the Daughter"/>
    <xs:enumeration value="a2031C"/>
-   <xs:enumeration value="a2034C Platzhalter"/>
+   <xs:enumeration value="a2034C Lending and Repaying: Progressively Worse (or Better) Bargain"/>
    <xs:enumeration value="a2034C"/>
-   <xs:enumeration value="a2042 Platzhalter"/>
+   <xs:enumeration value="a2042 Chain of Accidents"/>
    <xs:enumeration value="a2042"/>
-   <xs:enumeration value="a2335 Platzhalter"/>
+   <xs:enumeration value="a2335 Tales Filled with Contradictions"/>
    <xs:enumeration value="a2335"/>
 
    <xs:enumeration value="aTMH761 Riddle of the Sphinx"/>
@@ -3941,7 +3940,7 @@
    <xs:enumeration value="anh556"/>
    <xs:enumeration value="anh556 Лошадь у меня левша"/>
    <xs:enumeration value="anh557"/>
-   <xs:enumeration value="anh557 Что стало с мулом1"/>
+   <xs:enumeration value="anh557 Что стало с мулом"/>
    <xs:enumeration value="anh558"/>
    <xs:enumeration value="anh558 Как ехать на осле"/>
    <xs:enumeration value="anh559"/>
